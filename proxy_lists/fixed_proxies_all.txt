@@ -1,14 +1,21 @@
-# profile-title: 🚀 Telegood VPN (ВСЕ ЖИВЫЕ от 29.11.2026 02:57)
-# 🛡️ Total Alive: 10
-# 📊 Stats: Вход: 1169 | Пинг: 14 | >300KB/s: 10 | SB-Old: 6 | SB-HY: 10 | Clash: 10 | iOS: 10
+# profile-title: 🚀 Telegood VPN (ВСЕ ЖИВЫЕ от 29.11.2026 04:03)
+# 🛡️ Total Alive: 17
+# 📊 Stats: Вход: 1194 | Пинг: 24 | >300KB/s: 17 | SB-Old: 13 | SB-HY: 17 | Clash: 17 | iOS: 16
 
-vless://87bd811a-09d0-4eb8-a391-2d3b739ab4c3@89.167.80.209:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=edge-test-01.arrowinout.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B77%5D
-vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B2%5D
-vless://632a4f96-e02f-4f9f-a995-8a5f1ffffd04@18.193.69.87:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=B2ZQo5nrMuDMDePWEcLkJB41hYRMkguc6FzbMm4cYyI&security=reality&sni=www.amazon.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B204%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.133.241.233:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B106%5D
+vless://87bd811a-09d0-4eb8-a391-2d3b739ab4c3@89.167.80.209:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=edge-test-01.arrowinout.com&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B32%5D
+vless://87bd811a-09d0-4eb8-a391-2d3b739ab4c3@89.167.80.209:443?encryption=none&fp=firefox&security=tls&sni=edge-test-01.arrowinout.com&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B31%5D
+vless://018cc321-b683-400c-84df-9f94fc14e44f@c3f5cb9e.fi23.h1clayd.shop:443?type=tcp&headerType=none&security=reality&encryption=none&sni=c3f5cb9e.fi23.h1clayd.shop&fp=firefox&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&sid=aaf5efcafe9a1b1e&spx=/822b9c4bb1a2055&flow=xtls-rprx-vision#%F0%9F%87%A8%F0%9F%87%BE%20Cyprus%20%5B9%5D
+vless://c762af05-2e92-4133-bc30-8cf45dd40a28@188.114.99.137:80?encryption=none&security=none&type=ws&host=suh.cryptofront.uk&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B77%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@18.132.195.197:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B21%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.133.241.233:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B137%5D
+vless://632a4f96-e02f-4f9f-a995-8a5f1ffffd04@18.193.69.87:443?flow=xtls-rprx-vision&fp=firefox&pbk=B2ZQo5nrMuDMDePWEcLkJB41hYRMkguc6FzbMm4cYyI&security=reality&sni=www.amazon.com&type=raw#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B21%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@18.193.102.118:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B26%5D
+vless://87bd811a-09d0-4eb8-a391-2d3b739ab4c3@89.167.80.209:443?security=tls&type=raw&sni=edge-test-01.arrowinout.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B30%5D
+hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@85.117.240.253:25043?sni=b1636ft.us17.h1clayd.shop&pinSHA256=df817af6d3b9bd450c6245173355c87352446f7a670d955568e262f6969724a9#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B410%5D
+vless://ecf6424f-b280-46c9-8522-08c814b3fb69@160.5.217.204:80?type=ws#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B1%5D
+hysteria2://8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6@23.94.78.254:443?insecure=1&sni=dl2.yuanshicheng.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B86%5D
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.141.73.90:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w&sid=449f801b009f33f4&sni=e293c7t.us6.h1clayd.click#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B1%5D
+vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsIm5hbWUiOiJKUCBcdWQ4M2NcdWRkZWZcdWQ4M2NcdWRkZjUgfCBAUmF5ZGlrYWx4IHwgRTRFMzFCIiwibmV0Ijoid3MiLCJwYXRoIjoiL2UwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNS12bSIsInBvcnQiOjg4ODAsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IEphcGFuIFsyOV0iLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@us3b.h1cloud.asia:25043?sni=b1636ft.us17.h1clayd.shop&security=tls&pinSHA256=df817af6d3b9bd450c6245173355c87352446f7a670d955568e262f6969724a9#%F0%9F%87%A8%F0%9F%87%BE%20Cyprus%20%5B3%5D
-hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@85.117.240.253:25043?sni=b1636ft.us17.h1clayd.shop&pinSHA256=df817af6d3b9bd450c6245173355c87352446f7a670d955568e262f6969724a9#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B405%5D
-vless://131e581e-42c2-474d-a22f-91d19f5b4652@141.193.213.20:8443?encryption=none&fp=firefox&host=sg16.gigaray.store&path=/gigaray&security=tls&sni=sg16.gigaray.store&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B4%5D
-hysteria2://8JyKbwVKjhMSF8b1WjuIpImoXKUCfn6@23.94.78.254:443?sni=dl2.yuanshicheng.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B407%5D
-vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.183.11:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&spx=/v/7zpcygyz3dulk&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B196%5D
-hysteria2://nDEKfD96Ue@144.34.238.191:43812?sni=us.777678.xyz#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B406%5D
+vless://c762af05-2e92-4133-bc30-8cf45dd40a28@188.114.99.137:80?type=ws&host=suh.cryptofront.uk&packetEncoding=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B76%5D
+hysteria2://nDEKfD96Ue@144.34.238.191:43812?sni=us.777678.xyz#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B411%5D
