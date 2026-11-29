@@ -1,16 +1,16 @@
-# profile-title: 📦 Telegood Sing-box (ТОП-32 от 29.11.2026 18:19)
+# profile-title: 📦 Telegood Sing-box (ТОП-32 от 29.11.2026 19:27)
 # 🛡️ Verified Legacy: 12
-# 📊 Stats: Вход: 1471 | Пинг: 23 | >300KB/s: 12 | SB-Old: 11 | SB-HY: 12 | Clash: 12 | iOS: 12
+# 📊 Stats: Вход: 1419 | Пинг: 23 | >300KB/s: 12 | SB-Old: 7 | SB-HY: 11 | Clash: 12 | iOS: 10
 
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@151.236.114.141:6443?encryption=none&fp=qq&pbk=pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8&security=reality&sid=f3e8b2b1&sni=max.ru&spx=/&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B77%5D
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&fp=chrome&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B2%5D
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@6bf329t.nl18.h1clayd.click:443?security=reality&type=tcp&packetEncoding=xudp&sni=6bf329t.nl18.h1clayd.click&fp=firefox&flow=xtls-rprx-vision&sid=92aee92130b46fe2&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&encryption=none#%F0%9F%87%B7%F0%9F%87%B4%20Romania%20%5B5%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.133.241.233:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B148%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.195.197:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B23%5D
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@153.56.231.163:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM&sid=92aee92130b46fe2&sni=6bf329t.nl22.h1clayd.shop#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B25%5D
-vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJKUCBcdWQ4M2NcdWRkZWZcdWQ4M2NcdWRkZjUgfCBAUmF5ZGlrYWx4IHwgOThBNDg5IiwibmV0Ijoid3MiLCJwYXRoIjoiZTA4NTY1MDgtZDY5My00NTBhLWEwOTktNDU1MDkxZGM0ZjI1LXZtIiwicGNzIjoiIiwicG9ydCI6ODg4MCwicHMiOiJcdWQ4M2NcdWRkZWZcdWQ4M2NcdWRkZjUgSmFwYW4gWzI3XSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-us-004.fastervpn.world:443/?sni=vpn-us-004.fastervpn.world&insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B455%5D
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?encryption=none&type=tcp&security=tls&sni=hy.cksurge.ir&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B23%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.133.241.233:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B159%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.195.197:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B33%5D
+hysteria2://d4b22fd3@189.24.108.68:27841?sni=www.bing.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B187%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxejVkNkMzLTBaSjVwa2hmWXVuQUpn@204.174.100.19:1032#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B88%5D
+vless://22fceaac-aef2-41ad-a131-06bb7919c6f9@87.120.106.95:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=samoanews.com&host=samoanews.com&mode=auto#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B10%5D
+vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsIm5hbWUiOiJKUCBcdWQ4M2NcdWRkZWZcdWQ4M2NcdWRkZjUgfCBAUmF5ZGlrYWx4IHwgRTRFMzFCIiwibmV0Ijoid3MiLCJwYXRoIjoiL2UwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNS12bSIsInBvcnQiOjg4ODAsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IEphcGFuIFsyNF0iLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?sni=river-3-317.rtbcdn.ru&alpn=h2&type=grpc&serviceName=api.v1.StreamService&fp=edge&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B908%5D
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?sni=vpn-us-004.fastervpn.world#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B488%5D
+hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@213.165.32.210:8443?sni=se-213-165-32-210.sslip.io#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B1%5D
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&fp=firefox&security=tls&sni=hy.cksurge.ir&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B1%5D
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@151.236.114.141:6443?encryption=none&fp=firefox&pbk=pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8&security=reality&sid=f3e8b2b1&sni=max.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B78%5D
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@153.56.231.163:443?security=reality&type=tcp&packetEncoding=xudp&sni=6bf329t.nl22.h1clayd.shop&fp=firefox&flow=xtls-rprx-vision&sid=92aee92130b46fe2&pbk=p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B26%5D
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?encryption=none&type=tcp&security=tls&sni=hy.cksurge.ir&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B21%5D
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&fp=chrome&type=tcp&headerType=none#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B2%5D
