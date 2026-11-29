@@ -1,26 +1,18 @@
-# profile-title: 🚀 Telegood VPN (ВСЕ ЖИВЫЕ от 29.11.2026 14:54)
-# 🛡️ Total Alive: 22
-# 📊 Stats: Вход: 1604 | Пинг: 32 | >300KB/s: 22 | SB-Old: 20 | SB-HY: 22 | Clash: 22 | iOS: 16
+# profile-title: 🚀 Telegood VPN (ВСЕ ЖИВЫЕ от 29.11.2026 16:03)
+# 🛡️ Total Alive: 14
+# 📊 Stats: Вход: 1469 | Пинг: 21 | >300KB/s: 14 | SB-Old: 10 | SB-HY: 14 | Clash: 14 | iOS: 13
 
-vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?sni=river-3-317.rtbcdn.ru&alpn=h2&type=grpc&serviceName=api.v1.StreamService&fp=edge&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B905%5D
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@85.208.86.68:443?sni=river-3-317.rtbcdn.ru&alpn=h2&type=grpc&serviceName=api.v1.StreamService&fp=edge&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B889%5D
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&fp=firefox&security=tls&sni=hy.cksurge.ir&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B1%5D
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?encryption=none&type=tcp&security=tls&sni=hy.cksurge.ir&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B18%5D
-hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@213.165.32.210:8443?sni=se-213-165-32-210.sslip.io#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B36%5D
-vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@fra2-pool-rw.hpdata.click:443?flow=xtls-rprx-vision&encryption=none&security=reality&type=tcp&sni=wargaming.net&pbk=vHJX7H9hE6KLCsy66F66z-PD7D-pRp5VgllwKMXifVc&sid=d5edb85fa182f3c1&fp=firefox#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@18.170.98.232:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B33%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.195.197:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B36%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@18.175.44.176:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B34%5D
-vless://943bbd69-e076-4113-9953-349ab535b6ef@151.101.193.242:443?type=ws&headerType=none&security=tls&encryption=none&sni=fearfully-tilt.cdn-content.com&fp=firefox&path=/ws&host=fearfully-tilt.cdn-content.com#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B220%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.133.241.233:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B161%5D
-vless://b773112d-4842-4935-93b6-a7f9521b1734@87.120.106.21:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&sni=cdn2.worldoftanks.com#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B10%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@18.193.102.118:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B74%5D
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?type=ws&path=/%25252Fworryfree&host=sg-vless-ws.bypass.id#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B1096%5D
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?security=none&type=ws&path=//worryfree&host=sg-vless-ws.bypass.id&packetEncoding=xudp#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B1097%5D
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?type=ws&host=sg-vless-ws.bypass.id#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B1095%5D
-vless://2098ca45-e61c-001d-ad7d-8badb6b154f4@nl-ams1.connect.accessboy.com:443?security=reality&encryption=none&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&headerType=none&fp=firefox&spx=/&type=tcp&flow=xtls-rprx-vision&sni=nl-ams1.connect.accessboy.com&sid=1c5869a95671bcb0#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B90%5D
-vless://05f53797-bd04-4006-8a78-41c071e67837@108.138.26.63:80?security=none&type=ws&path=/tikvpn2/&host=d27g7kjkk3cw22.cloudfront.net&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B211%5D
-vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsIm5hbWUiOiJKUCBcdWQ4M2NcdWRkZWZcdWQ4M2NcdWRkZjUgfCBAUmF5ZGlrYWx4IHwgRTRFMzFCIiwibmV0Ijoid3MiLCJwYXRoIjoiL2UwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNS12bSIsInBvcnQiOjg4ODAsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IEphcGFuIFszMl0iLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
-vless://431926d1-2d09-4952-a8cc-7e1927ffda1c@176.126.122.236:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&sni=cdn2.worldoftanks.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B203%5D
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IEphcGFuIFszXSIsImFkZCI6IjE0MS4xMS4xMzkuMTAyIiwicG9ydCI6IjMyNTE1IiwiaWQiOiIwODFkYmY1YS1kOGI2LTQwYzgtOTZmOC0zYzRjYTlmNTA0NDIiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiIiLCJzbmkiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
-vless://36edddde-95f7-4f30-966e-6c19c737ef55@free.fugui.lol:54075?type=tcp&security=reality&flow=xtls-rprx-vision&fp=ios&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83&sni=swdist.apple.com&quicSecurity=none#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%5B3%5D
-vless://a76b07ff-6fde-48d3-9c00-17a17ec3850d@free.fugui.lol:54075?type=tcp&encryption=none&host=&path=&headerType=none&quicSecurity=none&serviceName=&security=reality&flow=xtls-rprx-vision&fp=ios&insecure=0&pcs=&sni=swdist.apple.com&pbk=IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ&sid=fa514b83#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%5B4%5D
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?encryption=none&type=tcp&security=tls&sni=hy.cksurge.ir&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B26%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.195.197:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B32%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.133.241.233:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B157%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@18.175.44.176:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B33%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@18.170.98.232:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B34%5D
+hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@213.165.32.210:8443?sni=se-213-165-32-210.sslip.io#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B42%5D
+vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@85.234.79.18:443?flow=xtls-rprx-vision&security=reality&sni=wargaming.net&fp=firefox&pbk=b6XNvGkwP3WJW5ghzP144NFhilg4YGHEZBc9kXCg1kg&sid=b41a7f2ce963d81a&encryption=none&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B6%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@18.193.102.118:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B96%5D
+vless://05f53797-bd04-4006-8a78-41c071e67837@108.138.26.63:80?security=none&type=ws&path=/tikvpn2/&host=d27g7kjkk3cw22.cloudfront.net&packetEncoding=xudp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B179%5D
+vmess://eyJhZGQiOiIxNjEuMzMuMjAuMjU1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImUwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNSIsIm5hbWUiOiJKUCBcdWQ4M2NcdWRkZWZcdWQ4M2NcdWRkZjUgfCBAUmF5ZGlrYWx4IHwgRTRFMzFCIiwibmV0Ijoid3MiLCJwYXRoIjoiL2UwODU2NTA4LWQ2OTMtNDUwYS1hMDk5LTQ1NTA5MWRjNGYyNS12bSIsInBvcnQiOjg4ODAsInBzIjoiXHVkODNjXHVkZGVmXHVkODNjXHVkZGY1IEphcGFuIFs0MV0iLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?insecure=1#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%5B2%5D
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?alpn=h3&insecure=1&security=tls&sni=mother-earth.fyi#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%5B1%5D
