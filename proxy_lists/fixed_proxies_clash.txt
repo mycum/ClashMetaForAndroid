@@ -1,25 +1,13 @@
-# profile-title: 🚀 Telegood Clash (ТОП-32 от 03.12.2026 12:09)
-# 🛡️ Verified Elite: 21
-# 📊 Stats: Вход: 3504 | Пинг: 165 | >300KB/s: 21 | SB-Old: 20 | SB-HY: 20 | Clash: 21 | iOS: 16
+# profile-title: 🚀 Telegood Clash (ТОП-32 от 03.12.2026 13:31)
+# 🛡️ Verified Elite: 9
+# 📊 Stats: Вход: 3081 | Пинг: 17 | >300KB/s: 9 | SB-Old: 9 | SB-HY: 9 | Clash: 9 | iOS: 9
 
-vless://774c9b17-929d-464a-bff6-08fa22cc5742@95.129.236.149:443?security=tls&sni=d.nehtar.ru&alpn=http/1.1&fp=firefox&type=ws&path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357#LTE/5G%20%D0%92%D1%81%D0%B5%20%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B%20%F0%9F%87%AA%F0%9F%87%BA%20%5B1%5D
-vless://eb0bc4e6-1e55-443e-9a69-1902c256f04b@23.227.38.74:2053?security=tls&type=ws&host=kAmRAN03-A130Yz-3.KAMRAn-03.WoRkers.deV&path=/&fp=chrome&sni=kAmRAN03-A130Yz-3.KAMRAn-03.WoRkers.deV#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B321%5D
-vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@fu.baiproxy.us.ci:2087?security=tls&fp=qq&type=ws&headerType=none&host=fu.baiproxy.us.ci&path=/%3Fed%3D2560#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1840%5D
-vless://7a23916f-217d-4121-af44-b6f0f9ee31a6@assets.mediahubcorp.uk:443?alpn=h2&fp=firefox&security=tls&serviceName=media.v2.ObjectService&sni=assets.mediahubcorp.uk&type=grpc#NL%20%F0%9F%87%B3%F0%9F%87%B1%20%5B21%5D
-vless://a251388d-7c66-4830-91b0-01ad156f36ca@188.225.82.169:443?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=OYVtWnqVgPRCwPtEjE9pWX-iy_fdXtuDn1DfkvsXNB0&security=reality&sni=s3.lorecloude.ru&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B621%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@3.8.114.142:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B105%5D
-vless://32a4a5ea-c444-4487-abb1-77ba7dcb9819@185.86.147.204:14443?security=tls&sni=gas.rtkdvbr.cc&alpn=http/1.1&fp=firefox&type=ws&path=/euapws#LTE/5G%20%D0%92%D1%81%D0%B5%20%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B%20%F0%9F%87%AA%F0%9F%87%BA%20%5B4%5D
-vless://7937f0f7-a291-4947-82fc-8b2a8e279667@4ad17eg.es17.h1clayd.shop:443?type=grpc&security=reality&fp=firefox&pbk=ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY&sid=4861a62f39181e33&sni=4ad17eg.es17.h1clayd.shop&mode=multi&serviceName=7232d6f110bc&spx=/#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B35%5D
-vless://09e3572d-8545-4433-bb9e-679a37b9c52e@de.srv.hiddenmedia.pw:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=de.srv.hiddenmedia.pw&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B96%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptWFVsQWIya2VrdFBuczBUaGJDUG1B@172.237.89.98:1081#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B101%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.57.116:443#%F0%9F%8C%90%20Anycast-IP%20%5B145%5D
-vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@usah.fastdbn.com:8443?fp=qq&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&security=reality&serviceName=ftp.debian.org&sni=ftp.debian.org&type=grpc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1327%5D
-vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?fp=chrome&path=/vless&security=tls&sni=cloudzy.tvbs747.eu.cc&type=ws#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B40%5D
-vless://f876a6ee-ae60-46c2-8d69-22e50ab287e5@104.207.135.85:8443?security=tls&type=ws&path=/&host=z0oz5crz.easyiran.org&sni=z0oz5crz.easyiran.org&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1217%5D
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZjEwIEFueWNhc3QtSVAgWzQ5XSIsImFkZCI6Im1haW50YWluZWQtdGhlcmVmb3JlLXB1YmxpY2F0aW9ucy10cmFuc3BvcnQudHJ5Y2xvdWRmbGFyZS5jb20iLCJwb3J0Ijo0NDMsImlkIjoiMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJwYXRoIjoiLzJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYS12bSIsImhvc3QiOiJtYWludGFpbmVkLXRoZXJlZm9yZS1wdWJsaWNhdGlvbnMtdHJhbnNwb3J0LnRyeWNsb3VkZmxhcmUuY29tIiwidGxzIjoidGxzIiwic25pIjoibWFpbnRhaW5lZC10aGVyZWZvcmUtcHVibGljYXRpb25zLXRyYW5zcG9ydC50cnljbG91ZGZsYXJlLmNvbSIsInR5cGUiOiJub25lIiwiYWxwbiI6IiIsImZwIjoiY2hyb21lIn0=
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@3146e2t.es15.h1clayd.shop:443?encryption=none&security=reality&sni=3146e2t.es15.h1clayd.shop&fp=firefox&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&sid=3989d4c92a195470&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B43%5D
-vless://eb0bc4e6-1e55-443e-9a69-1902c256f04b@23.227.38.74:2053?security=tls&sni=kAmRAN03-A130Yz-3.KAMRAn-03.WoRkers.deV&type=ws&host=kAmRAN03-A130Yz-3.KAMRAn-03.WoRkers.deV&path=/%3Fed%3D2560&fp=chrome#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B320%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptWFVsQWIya2VrdFBuczBUaGJDUG1B@sg.sth-outline.giize.com:1081#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B83%5D
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&fp=firefox&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&sid=3989d4c92a195470&sni=3146e2t.es15.h1clayd.shop#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%AA%F0%9F%87%B8%20%5B1%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp2dWd1VmZhZzJadDVHalZlT0dBcDRB@172.237.89.98:1081#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B100%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp2dWd1VmZhZzJadDVHalZlT0dBcDRB@sg.sth-outline.giize.com:1081#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B82%5D
+vless://774c9b17-929d-464a-bff6-08fa22cc5742@95.129.236.149:443?security=tls&sni=d.nehtar.ru&alpn=http/1.1&fp=firefox&type=ws&path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B365%5D
+vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@fu.baiproxy.us.ci:2087?security=tls&fp=qq&type=ws&headerType=none&host=fu.baiproxy.us.ci&path=/%3Fed%3D2560#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1828%5D
+vless://32a4a5ea-c444-4487-abb1-77ba7dcb9819@185.86.147.204:14443?security=tls&sni=gas.rtkdvbr.cc&alpn=http/1.1&fp=firefox&type=ws&path=/euapws#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B503%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.57.116:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B70%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptWFVsQWIya2VrdFBuczBUaGJDUG1B@sg.sth-outline.giize.com:1081#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%5B4%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@3.8.114.142:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B69%5D
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=/zaya&security=none&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B77%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptWFVsQWIya2VrdFBuczBUaGJDUG1B@172.237.89.98:1081#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B103%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp2dWd1VmZhZzJadDVHalZlT0dBcDRB@172.237.89.98:1081#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B102%5D
