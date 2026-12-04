@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 04.12.2026 14:18)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 04.12.2026 15:33)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 2699 | Пинг: 29 | >300KB/s: 22 | SB-Old: 17 | SB-HY: 22 | Clash: 22 | iOS: 16
+# 📊 Stats: Вход: 2156 | Пинг: 29 | >300KB/s: 17 | SB-Old: 12 | SB-HY: 17 | Clash: 17 | iOS: 16
 
-hysteria2://5db78e15-0491-4c6f-a51e-1428bd7fcfcd@195.133.73.61:443?fp=firefox&sni=ru-forever-7.fantoff.online#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B337%5D
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@172.86.66.176:35693?encryption=none&security=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B32%5D
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@djpq1e14e.de-node.552213.xyz:20000?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=eNxJQT_SOUXffIEYgsx7yroxEH3D89I830k6O6vRZjQ&sid=2c77dc20&sni=sekolahngentot.pages.dev#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B73%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.229.174:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B54%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@52.56.191.141:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B56%5D
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&sni=ru.mediavitrina.com#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B718%5D
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@188.132.174.237:55164?security=none&host=/%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&type=raw#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.57.116:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B53%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.177.252.242:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B188%5D
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@timeweb-1hmq5ehr3ievlnabv8l2.concept7.ru:443?pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&security=tls&sni=hysteria-gjrao4f1.concept7.ru#%F0%9F%8C%90%20Anycast-IP%20%5B314%5D
-ss://eGNoYWNoYTIwLWlldGYtcG9seTEzMDU6QTFIT0ZGNCtxTERja2RuVktwTmU2bG1xUXB5NExLcXNHakdVY3FoSHBVST0@dlc.deltapc.digital:8080#%F0%9F%87%AE%F0%9F%87%B7%20Iran%20%5B2%5D
-vless://4035253a-9374-4eea-9da1-acd304dc7c9d@78.40.219.243:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&fp=firefox&sni=edge.copperkiln.top#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%2ACIDR%20%5B1%5D
-vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?fp=chrome&path=/vless&security=tls&type=ws&sni=cloudzy.tvbs747.eu.cc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B52%5D
-vless://018a0a24-2004-4a65-9a84-45b90773ba2a@188.114.99.137:80?host=sg2.encryzon.com&security=none&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1377%5D
-vless://1eb1ab2f-15d1-4a99-b824-fc329ac45640@my1.oh-node.com:443?security=reality&type=tcp&fp=chrome&flow=xtls-rprx-vision&sid=c9873452e00ba0bd&pbk=PJjtKzpZHwxP7GD1fq_UkdWgHaW4IenVRcZuZEgMmmQ&sni=www.setel.com#%F0%9F%87%B2%F0%9F%87%BE%20Malaysia%20%5B5%5D
-vless://eafa9bd1-1cad-4815-9cdf-6a44b30f18d6@199.102.217.41:443?security=tls&fp=chrome&type=tcp&headerType=none&path=/&sni=www.microsoft.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2600%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.229.174:443#%F0%9F%8C%90%20Anycast-IP%20%5B369%5D
+vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&fp=chrome&sni=www.microsoft.com#4Mohsen-c44deaddc8%20%5B1%5D
+ss://eGNoYWNoYTIwLWlldGYtcG9seTEzMDU6QTFIT0ZGNCtxTERja2RuVktwTmU2bG1xUXB5NExLcXNHakdVY3FoSHBVST0@dlc.deltapc.digital:8080#%F0%9F%87%AE%F0%9F%87%B7%20Iran%20%5B1%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.178.6.34:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B45%5D
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8_%E7%BE%8E%E5%9B%BD%2046%20%5B1%5D
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@188.114.99.137:80?security=none&type=ws&path=/&host=sg2.encryzon.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1425%5D
+vless://1eb1ab2f-15d1-4a99-b824-fc329ac45640@my1.oh-node.com:443?security=reality&type=tcp&fp=chrome&flow=xtls-rprx-vision&sid=c9873452e00ba0bd&pbk=PJjtKzpZHwxP7GD1fq_UkdWgHaW4IenVRcZuZEgMmmQ&sni=www.setel.com#%F0%9F%87%B2%F0%9F%87%BE%20Malaysia%20%5B4%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.177.252.242:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B176%5D
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=/zaya&security=none&type=ws&sni=aisplay.ais.co.th#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B75%5D
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?encryption=none&host=sg2.encryzon.com&path=/&security=none&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B52%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.135.30:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B49%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@52.56.191.141:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B60%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.57.116:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B59%5D
+vless://3ccd4868-0a8b-4896-9da4-a31db91f621b@sg2.encryzon.com:443?alpn=http/1.1&encryption=none&fp=chrome&host=&path=/&security=tls&type=ws&sni=zoom.us#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B180%5D
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@timeweb-1hmq5ehr3ievlnabv8l2.concept7.ru:443?pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&security=tls&sni=hysteria-gjrao4f1.concept7.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B379%5D
+vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&fp=chrome&sni=www.microsoft.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B179%5D
