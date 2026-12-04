@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 04.12.2026 10:20)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 04.12.2026 11:42)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 3161 | Пинг: 145 | >300KB/s: 39 | SB-Old: 10 | SB-HY: 32 | Clash: 32 | iOS: 16
+# 📊 Stats: Вход: 2911 | Пинг: 69 | >300KB/s: 22 | SB-Old: 9 | SB-HY: 21 | Clash: 22 | iOS: 16
 
-vless://50414e45-4c5f-5a45-5553-9c45f3fee7fb@103.116.7.10:2053?security=tls&type=ws&path=/stream/PANEL_ZEUS/9c45f3fee7fb&host=dzzxiyeku44s.mahdihonarvar5.workers.dev&packetEncoding=xudp&fp=chrome&sni=dzzxiyeku44s.mahdihonarvar5.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2041%5D
-vless://774c9b17-929d-464a-bff6-08fa22cc5742@95.129.236.149:443?security=tls&alpn=http/1.1&fp=firefox&type=ws&path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357&encryption=none&sni=d.nehtar.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B523%5D
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@timeweb-1hmq5ehr3ievlnabv8l2.concept7.ru:443?pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&security=tls&sni=hysteria-gjrao4f1.concept7.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B411%5D
-vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@fu.baiproxy.us.ci:2087?security=tls&fp=chrome&type=ws&headerType=none&host=fu.baiproxy.us.ci&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1809%5D
-vless://b69cf773-da16-486e-afce-a45b94f998b3@78.142.230.231:8443?encryption=none&security=tls&fp=chrome&type=ws&path=/flow%3D&host=senflarelink-node-m3bfbn.pages.dev&sni=senflarelink-node-m3bfbn.pages.dev#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%5B24%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.177.252.242:443#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%5B3%5D
-vless://b69cf773-da16-486e-afce-a45b94f998b3@103.251.167.112:8443?encryption=none&security=tls&fp=chrome&type=ws&path=/flow%3D&host=senflarelink-node-m3bfbn.pages.dev&sni=senflarelink-node-m3bfbn.pages.dev#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B319%5D
-vless://ebb467e7-97b3-4b3a-a867-ef17ff29a17d@45.192.12.180:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=AUZ2SWs0iGFAWLaJXrosIglPHvekTlc4P_cMSsAuxgI&security=reality&sid=6e89b57fc33833ae&type=tcp&sni=shop-nancy.whit3.net#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B136%5D
-hysteria2://42ce3cef-2e83-48b7-808b-0e92d68e3279@outh.yandex-cloud.org:54183?sni=outh.yandex-cloud.org#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B294%5D
-vless://59413788-5d3f-4860-8fbb-d411b82cb4eb@onhit.shalanax.com:443?type=tcp&alpn=h2,http/1.1&encryption=none&headerType=none&security=tls&fp=chrome&sni=m.zoom.us#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B85%5D
-hysteria2://203d1d64-3313-11ed-bb74-f23c9164ca5d@95691df5-tmm5c0-trpvht-1ey07.hk3.hyhuawei.com:443?sni=95691df5-tmm5c0-trpvht-1ey07.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B20%5D
-vless://a929e41a-bef4-4b67-a647-f2070ead53a7@176.126.122.121:443?flow=xtls-rprx-vision&fp=firefox&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&security=reality&type=tcp&sni=my.worldoftanks.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B971%5D
-vless://018a0a24-2004-4a65-9a84-45b90773ba2a@188.114.99.137:80?security=none&type=ws&path=/&host=sg2.encryzon.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B458%5D
-vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=/zaya&security=none&type=ws&sni=aisplay.ais.co.th#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B78%5D
-hysteria2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com:443?sni=e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B52%5D
-hysteria2://40fb1315-191a-11ed-b0ca-f23c91cfbbc9@df2f9fd8-tpsyo0-tqsp0c-1imi4.hk3.hyhuawei.com:443?sni=df2f9fd8-tpsyo0-tqsp0c-1imi4.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B38%5D
+vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@fu.baiproxy.us.ci:2087?security=tls&fp=chrome&type=ws&headerType=none&host=fu.baiproxy.us.ci&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1765%5D
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@timeweb-1hmq5ehr3ievlnabv8l2.concept7.ru:443?pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&security=tls&sni=hysteria-gjrao4f1.concept7.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B448%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.31.20:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B230%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.177.252.242:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B149%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.229.174:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B55%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.57.116:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B54%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.220.83.236:443#%F0%9F%8C%90%20Anycast-IP%20%5B82%5D
+vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&fp=chrome&sni=www.microsoft.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B100%5D
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@188.114.99.137:80?security=none&type=ws&path=/&host=sg2.encryzon.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B440%5D
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=/zaya&security=none&type=ws&sni=aisplay.ais.co.th#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B69%5D
+vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@38.175.200.121:443?security=tls&fp=chrome&type=ws&headerType=none&host=vip.freevpn.cloudns.biz&path=/0bb8b560-b056-4245-8b9d-231a0a78c54b&sni=vip.freevpn.cloudns.biz#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B122%5D
+hysteria2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@e4f43c44-tpsyo0-u1vxv2-v3c2.hk3.hyhuawei.com:443/?sni=e4f43c44-tpsyo0-u1vxv2-v3c2.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B49%5D
+hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com:443?sni=4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B47%5D
+hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@e456acd5-tpneo0-tujecz-1qkeg.hk3.hyhuawei.com:443?sni=e456acd5-tpneo0-tujecz-1qkeg.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B153%5D
+hysteria2://5a4c13ae-6673-11ee-a149-f23c9164ca5d@a51e1808-tpneo0-tpda83-1lkbs.hk3.hyhuawei.com:443?sni=a51e1808-tpneo0-tpda83-1lkbs.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B43%5D
+hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com:443?sni=e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B35%5D
