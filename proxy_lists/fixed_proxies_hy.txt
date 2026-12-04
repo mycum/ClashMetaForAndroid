@@ -1,10 +1,13 @@
-# profile-title: ⚡ Telegood Sing-box HY2 (ТОП-32 от 04.12.2026 16:45)
-# 🛡️ Verified Elite: 6
-# 📊 Stats: Вход: 1832 | Пинг: 11 | >300KB/s: 6 | SB-Old: 3 | SB-HY: 6 | Clash: 6 | iOS: 6
+# profile-title: ⚡ Telegood Sing-box HY2 (ТОП-32 от 04.12.2026 17:58)
+# 🛡️ Verified Elite: 9
+# 📊 Stats: Вход: 1809 | Пинг: 17 | >300KB/s: 9 | SB-Old: 4 | SB-HY: 9 | Clash: 9 | iOS: 9
 
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.57.116:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B58%5D
-vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&fp=chrome&sni=www.microsoft.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B175%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.229.174:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B59%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@52.56.191.141:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B60%5D
-hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2279%5D
-vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&allowInsecure=1&fp=chrome&sni=www.microsoft.com#4Mohsen-c44deaddc8%20%5B1%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.135.30:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B44%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.229.174:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B40%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.178.6.34:443#GB%20%F0%9F%87%AC%F0%9F%87%A7%20%5B3%5D
+vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&allowInsecure=1&fp=chrome&sni=www.microsoft.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B193%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.177.252.242:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B204%5D
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&sni=ru.mediavitrina.com#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B545%5D
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8_%E7%BE%8E%E5%9B%BD%2046%20%5B1%5D
+vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&fp=chrome&sni=www.microsoft.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B194%5D
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&sni=ru.mediavitrina.com#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B543%5D
