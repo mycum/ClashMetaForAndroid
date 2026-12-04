@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 04.12.2026 20:27)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 04.12.2026 21:41)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 1853 | Пинг: 108 | >300KB/s: 45 | SB-Old: 8 | SB-HY: 32 | Clash: 32 | iOS: 16
+# 📊 Stats: Вход: 1827 | Пинг: 40 | >300KB/s: 31 | SB-Old: 22 | SB-HY: 30 | Clash: 31 | iOS: 16
 
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&type=raw#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B94%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.229.174:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B39%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.178.6.34:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B33%5D
-vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&fp=chrome&sni=www.microsoft.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B177%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.135.30:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B42%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.177.252.242:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B242%5D
-hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@9969bb96-tmm5c0-twuk0i-1hzyr.hk3.hyhuawei.com:443?sni=9969bb96-tmm5c0-twuk0i-1hzyr.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B375%5D
-vless://75af387f-99c5-47a8-9f1b-1eb9703a5707@aisplay.ais.co.th:80?encryption=none&security=none&type=ws&path=/pro&host=d3ovxdam53bl8f.cloudfront.net#%F0%9F%87%B9%F0%9F%87%AD%20Thailand%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@52.56.191.141:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B43%5D
-vmess://eyJhZGQiOiI5NC4xODIuMTQ1LjExNCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiMzkyOWEyMGMtMmJkOS00ZmViLWE4YzEtZWMzZTBkNDg2ZDYwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjUzOTAsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3IElyYW4gWzJdIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
-hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1542%5D
-vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&fp=chrome&sni=www.microsoft.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B178%5D
-hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com:443/?sni=ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B366%5D
-hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com:443/?sni=a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B295%5D
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?sni=0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B202%5D
-hysteria2://f609abb4-ed17-11ee-9fa2-f23c9164ca5d@a6edadd7-tmm5c0-txfm0f-1qxa1.hk3.hyhuawei.com:443/?sni=a6edadd7-tmm5c0-txfm0f-1qxa1.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B242%5D
+vless://a6c4de33-b99f-4ea0-8762-67eedd3917cc@bropas.netbazshop.ir:8080?security=reality&encryption=none&pbk=n6X7NsIIyoJD95edXX99lNR4Rm26bTl_2nVo3sml4jI&headerType=none&fp=firefox&spx=/&type=tcp&flow=xtls-rprx-vision&sid=488942&sni=tgju.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B230%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@c9na.mediastok.shop:2405?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox&sni=c9na.mediastok.shop#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B38%5D
+vless://6b9e1acd-643a-446a-be0b-a59f85d8e9dc@pol.appict.vip:3443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI&sid=79967aaf8d65ffbf&fp=firefox&sni=pol.appict.vip#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B15%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.178.6.34:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B61%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@u7ks.mediastok.shop:2408?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox&sni=u7ks.mediastok.shop#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%5B31%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.135.30:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B62%5D
+vless://6b9e1acd-643a-446a-be0b-a59f85d8e9dc@dan.appict.vip:3443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg&sid=419f18419de495ed&fp=firefox&sni=dan.appict.vip#%F0%9F%87%A9%F0%9F%87%B0%20Denmark%20%5B3%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@w3nf.mediastok.shop:2402?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox&sni=w3nf.mediastok.shop#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B38%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@p8dw.mediastok.shop:2400?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox&sni=p8dw.mediastok.shop#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B19%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.8.150.118:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B60%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.177.252.242:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B232%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.246.224:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B45%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@13.135.66.202:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B63%5D
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1631%5D
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@n2bc.mediastok.shop:2414?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox&sni=n2bc.mediastok.shop#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B107%5D
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&sni=pl.alderfield.apruxdomain.xyz#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B25%5D
