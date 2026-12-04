@@ -1,15 +1,49 @@
-# profile-title: 🚀 Telegood VPN (ВСЕ ЖИВЫЕ от 04.12.2026 19:11)
-# 🛡️ Total Alive: 11
-# 📊 Stats: Вход: 1778 | Пинг: 19 | >300KB/s: 11 | SB-Old: 6 | SB-HY: 11 | Clash: 11 | iOS: 11
+# profile-title: 🚀 Telegood VPN (ВСЕ ЖИВЫЕ от 04.12.2026 20:27)
+# 🛡️ Total Alive: 45
+# 📊 Stats: Вход: 1853 | Пинг: 108 | >300KB/s: 45 | SB-Old: 8 | SB-HY: 32 | Clash: 32 | iOS: 16
 
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.229.174:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B38%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.178.6.34:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B45%5D
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?sni=ru.mediavitrina.com&security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B558%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.177.252.242:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B233%5D
-vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&allowInsecure=1&sni=www.microsoft.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B159%5D
-vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.microsoft.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B160%5D
-vmess://eyJhZGQiOiI5NC4xODIuMTQ1LjExNCIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiIzOTI5YTIwYy0yYmQ5LTRmZWItYThjMS1lYzNlMGQ0ODZkNjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjUzOTAiLCJwcyI6Ilx1ZDgzY1x1ZGRlZVx1ZDgzY1x1ZGRmNyBJcmFuIFs1XSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
-hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8_%E7%BE%8E%E5%9B%BD%2046%20%5B1%5D
-vless://4735a740-a86d-428d-aeee-95e2e14c238d@wallweb1.shipzo.tech:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb1.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb1.shipzo.tech#IN%20%F0%9F%87%AE%F0%9F%87%B3%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@52.56.191.141:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B49%5D
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@46.243.233.254:20443?sni=ru.mediavitrina.com&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B560%5D
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&type=raw#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B94%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.134.229.174:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B39%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.178.6.34:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B33%5D
+vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&allowInsecure=1&sni=www.microsoft.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B177%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.135.30:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B42%5D
+vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.microsoft.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B178%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.177.252.242:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B242%5D
+hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@9969bb96-tmm5c0-twuk0i-1hzyr.hk3.hyhuawei.com:443?insecure=1&sni=9969bb96-tmm5c0-twuk0i-1hzyr.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B375%5D
+hysteria2://d095ecc6-7b69-11eb-b77b-f23c913c8d2b@ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com:443/?sni=ebd94864-tmm5c0-tvk1qn-19les.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B366%5D
+hysteria2://c11ff50c-f582-11ee-94df-f23c9164ca5d@a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com:443/?sni=a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B295%5D
+hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?sni=0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B202%5D
+hysteria2://f609abb4-ed17-11ee-9fa2-f23c9164ca5d@a6edadd7-tmm5c0-txfm0f-1qxa1.hk3.hyhuawei.com:443/?sni=a6edadd7-tmm5c0-txfm0f-1qxa1.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B242%5D
+hy2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@69471089-tpsyo0-u7lsyt-1khwf.hk3.hyhuawei.com:443?insecure=1&sni=69471089-tpsyo0-u7lsyt-1khwf.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B396%5D
+hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com:443?insecure=1&sni=3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B343%5D
+hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com:443?sni=63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B208%5D
+hysteria2://9d80dd14-ac44-11ee-a116-f23c9164ca5d@92e6c9f0-tmm5c0-twjnjx-1q9g2.hk3.hyhuawei.com:443/?sni=92e6c9f0-tmm5c0-twjnjx-1q9g2.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B279%5D
+hysteria2://ba64cdc5-c79a-326d-8e63-6903be8183a1@794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com:443/?sni=794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B384%5D
+hysteria2://8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9@e2d73212-tpneo0-u5ip77-duku.hk3.hyhuawei.com:443?insecure=1&sni=e2d73212-tpneo0-u5ip77-duku.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B297%5D
+hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com:443/?sni=00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B341%5D
+vless://75af387f-99c5-47a8-9f1b-1eb9703a5707@aisplay.ais.co.th:80?encryption=none&security=none&type=ws&path=/pro&host=d3ovxdam53bl8f.cloudfront.net#%F0%9F%87%B9%F0%9F%87%AD%20Thailand%20%5B1%5D
+hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com:443?sni=47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B201%5D
+hysteria2://3f514ea2-4662-11ed-a8bf-f23c91cfbbc9@d13a9838-tpsyo0-tsvp7t-1kcpe.hk3.hyhuawei.com:443/?sni=d13a9838-tpsyo0-tsvp7t-1kcpe.hk3.hyhuawei.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B364%5D
+hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@311648fa-tm3mo0-0-1rfon.hk3.hyhuawei.com:443/?sni=311648fa-tm3mo0-0-1rfon.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B338%5D
+hysteria2://f7d95364-607b-11ee-93af-f23c91369f2d@e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com:443?sni=e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B122%5D
+hysteria2://460749c2-bcef-11ee-89fc-f23c913c8d2b@70527201-tmm5c0-tubliy-1la7v.hk3.hyhuawei.com:443?insecure=1&sni=70527201-tmm5c0-tubliy-1la7v.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B288%5D
+hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@19b31441-tpneo0-ttx5yr-1j0y6.hk3.hyhuawei.com:443?sni=19b31441-tpneo0-ttx5yr-1j0y6.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B204%5D
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@52.56.191.141:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B43%5D
+hysteria2://1cce7df2-251c-11ee-9409-f23c9164ca5d@633b0024-tmm5c0-ttx5yr-1j0y6.hk3.hyhuawei.com:443/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B278%5D
+hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com:443?insecure=1&sni=b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B335%5D
+hysteria2://28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9@fc6ffc71-tmm5c0-ts3rye-mrtr.hk3.hyhuawei.com:443/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B291%5D
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@43.110.31.36:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1471%5D
+hysteria2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@879c2f71-tmm5c0-ttyyk7-1h0r9.hk3.hyhuawei.com:443/?sni=879c2f71-tmm5c0-ttyyk7-1h0r9.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B283%5D
+hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com:443/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B228%5D
+hysteria2://8f99107c-f091-11ee-9935-f23c9164ca5d@4e3e8635-tmm5c0-tvh2gy-1qzi1.hk3.hyhuawei.com:443/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B411%5D
+hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@0140873d-tpp9c0-tuu6ec-jjv2.hk3.hyhuawei.com:443/?sni=0140873d-tpp9c0-tuu6ec-jjv2.hk3.hyhuawei.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B337%5D
+hysteria2://8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9@b0022937-tmm5c0-tvb36r-1qwom.hk3.hyhuawei.com:443?insecure=1&sni=b0022937-tmm5c0-tvb36r-1qwom.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B344%5D
+vmess://eyJhZGQiOiI5NC4xODIuMTQ1LjExNCIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiIzOTI5YTIwYy0yYmQ5LTRmZWItYThjMS1lYzNlMGQ0ODZkNjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjUzOTAiLCJwcyI6Ilx1ZDgzY1x1ZGRlZVx1ZDgzY1x1ZGRmNyBJcmFuIFsyXSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1542%5D
+hysteria2://460749c2-bcef-11ee-89fc-f23c913c8d2b@2b0b3ce1-tpneo0-tubliy-1la7v.hk3.hyhuawei.com:443?sni=2b0b3ce1-tpneo0-tubliy-1la7v.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B126%5D
+hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?insecure=1&sni=fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B315%5D
+hysteria2://40e084d6-0316-11f0-90e2-f23c913c8d2b@78bc7982-tmm5c0-u0aht1-1rz5s.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B319%5D
+hysteria2://3be8cba8-b721-11ec-8b04-f23c91cfbbc9@3362983f-tpneo0-twuk0i-1hzyr.hk3.hyhuawei.com:443/?sni=3362983f-tpneo0-twuk0i-1hzyr.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B380%5D
+hysteria2://31676725-b0fd-fed2-c857-2da8ce5a6e4f@755802e4-tmm5c0-trnd2c-jjv2.hk3.hyhuawei.com:443/?sni=755802e4-tmm5c0-trnd2c-jjv2.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B348%5D
+hysteria2://a4c9b7cc-a816-11ed-9f65-f23c9164ca5d@120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com:443?sni=120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B131%5D
+hysteria2://c1785de0-212f-11ef-92aa-f23c9164ca5d@b0ae2b60-tmm5c0-tyn7s3-1q3dm.hk3.hyhuawei.com:443/?sni=b0ae2b60-tmm5c0-tyn7s3-1q3dm.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B310%5D
