@@ -1,8 +1,14 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 05.12.2026 23:26)
-# 🛡️ Verified Elite: 4
-# 📊 Stats: Вход: 1659 | Пинг: 18 | >300KB/s: 4 | SB-Old: 3 | SB-HY: 4 | Clash: 4 | iOS: 4
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 06.12.2026 00:38)
+# 🛡️ Verified Elite: 10
+# 📊 Stats: Вход: 1724 | Пинг: 21 | >300KB/s: 12 | SB-Old: 2 | SB-HY: 11 | Clash: 12 | iOS: 10
 
-vless://396c8904-49bf-4d4f-828e-ce86298e19f6@84.23.52.53:2103?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&security=reality&sid=11f303a9ff001d7c&type=raw&sni=747f0e.relay-edge.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B398%5D
-hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@vpn2.line.sdcsduhsdhfgsdf.ru:443/?hop_interval=10&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B139%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@16.61.237.83:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B46%5D
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@ahgy1rhme.idwy-node.552213.xyz:20000?flow=xtls-rprx-vision&fp=chrome&pbk=cvWfxxOeo8Uwn9zkeYZ5Hx2DWnAxm9ahmVaioSf7bVI&security=reality&sid=68214070&type=tcp&sni=www.ragora.de#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%5B33%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.7.16:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B46%5D
+hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@vpn2.line.sdcsduhsdhfgsdf.ru:443/?hop_interval=10&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%8C%90%20Anycast-IP%20%5B46%5D
+hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B165%5D
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@pl.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&sni=pl.alderfield.apruxdomain.xyz#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B6%5D
+hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B30%5D
+hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@1198e214-tpsyo0-tphxte-1h5u7.hk3.hyhuawei.com:443/?sni=1198e214-tpsyo0-tphxte-1h5u7.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B123%5D
+hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com:443/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B166%5D
+hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@828b02bd-tpsyo0-tqgoxo-mv7m.hk3.hyhuawei.com:443/?sni=828b02bd-tpsyo0-tqgoxo-mv7m.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B85%5D
+hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B51%5D
+hysteria2://ba64cdc5-c79a-326d-8e63-6903be8183a1@794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com:443/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B192%5D
