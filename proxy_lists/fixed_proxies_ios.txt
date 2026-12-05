@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 05.12.2026 16:06)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 05.12.2026 17:21)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 1999 | Пинг: 113 | >300KB/s: 42 | SB-Old: 25 | SB-HY: 32 | Clash: 32 | iOS: 16
+# 📊 Stats: Вход: 1870 | Пинг: 67 | >300KB/s: 41 | SB-Old: 29 | SB-HY: 32 | Clash: 32 | iOS: 16
 
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@thumbs.plumstatic.com:443?security=tls&type=ws&path=/ws&fp=chrome&encryption=none&sni=thumbs.plumstatic.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B83%5D
-vless://4d4da065-349b-4bdb-b705-a8bdb7a74f17@82.148.240.113:2097?flow=xtls-rprx-vision&security=reality&fp=firefox&pbk=fbmLQjD5YDZoElmr8RqRP8Lh4HxmVRlh2VYUWwyp_z8&sid=4058609b4311a5a2&encryption=none&type=tcp&sni=img.dota2top.shop#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%AC%F0%9F%87%A7%20%5B1%5D
-hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B238%5D
-vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.195.212:20044?security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B90%5D
-vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20084?type=tcp&headerType=none&security=reality&encryption=none&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu122.cdn77.icu#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B491%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.179.5.211:443#%F0%9F%8C%90%20Anycast-IP%20%5B454%5D
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@eu124.cdn77.icu:20047?type=tcp&security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu32.cdn77.icu#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1581%5D
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.197.155:443?security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=de.cdn77.icu#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B291%5D
+hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B319%5D
+vless://33c423f2-ecba-4b23-927a-4c5d0e017ebf@d780cfdf.nl19.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=rRl6Um92IHe06XWzyvcsRGvPNBO-UeU3dOC7UI1kXmM&sid=7e70a8579c560c14&fp=firefox&sni=d780cfdf.nl19.hopnode.icu#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%AA%F0%9F%87%AA%20%5B1%5D
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.196.22:8443?security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sni=eu69.cdn77.icu#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B227%5D
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.149.13:25661?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&sni=drive-spain.peregrine-sub.net#%F0%9F%87%B3%F0%9F%87%AC%20Nigeria%20%5B1%5D
-vless://bce0bca0-e75a-466c-b660-911a0f656586@ef5256t.fi23.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=3BgFEQl-czjXj0uLNlLtNljoA1-X82fBL6wDozBsDi4&sid=0388c3e2dc1d1caf&sni=ef5256t.fi23.hopnode.icu#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B21%5D
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn2.plumstatic.com:443?security=tls&type=ws&path=/ws&fp=chrome&encryption=none&sni=cdn2.plumstatic.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B86%5D
-vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@45.131.65.153:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=AiLOqdc8MtLlRdtyjM9wNd1CIStXleOlP6-NCOSKlTg&sni=auto-2.storagedirectguide.com#%F0%9F%87%A9%F0%9F%87%AA%20AetrisVPN%20%5B11%5D
-vless://5eae7479-a9e0-46e7-af35-0bf270fcf92b@cdn1.salamfox.ir:443?encryption=none&security=tls&fp=chrome&host=cdn1.salamfox.ir&type=ws&path=/5eae7479-a9e0-46e7-af35-0bf270fcf92b&sni=cdn1.salamfox.ir#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1172%5D
-vless://027b3aee-845e-4885-a213-f4b3dedf2635@202.160.76.247:51121?flow=xtls-rprx-vision&fp=firefox&pbk=m4-SEGMumgfL6cwukmKZsJDg4EGRJfh4I6ZOJ3BL-zg&security=reality&sid=8a27f139&type=tcp&sni=apple.com#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%5B8%5D
-vless://7858b795-6585-4b85-974b-2130209d16a8@se1.jp.fastline0927.com:443?flow=xtls-rprx-vision&fp=chrome&pbk=owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE&security=reality&sid=c5967a84c78d02d3&type=tcp&sni=www.hhgaa.cc#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%5B19%5D
-hysteria2://2408982813-20251210%3Abc473a68-a21a-407b-a0d3-35bb204bf26a@genshin-v4-italy.damaoooo.com:40000?sni=genshin-v4-italy.damaoooo.com#%F0%9F%8C%90%20Anycast-IP%20%5B55%5D
-hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@119.236.249.180:443?path=%2F&allow_&sni=54045aec-tpneo0-tv7dx2-py5w.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B45%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@16.61.237.83:443#GB%20%F0%9F%87%AC%F0%9F%87%A7%20%5B6%5D
+vless://5277afc8-abb3-4e87-9df6-b4f11fcb9311@13.143.239.64:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=rRl6Um92IHe06XWzyvcsRGvPNBO-UeU3dOC7UI1kXmM&sid=7e70a8579c560c14&sni=d780cfdf.nl19.hopnode.icu#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B23%5D
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi6.hopnode.icu:443?type=raw&security=reality&fp=firefox&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&sid=2ded94f2e874a146&sni=648bddt.fi6.hopnode.icu#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B84%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozZjBXYURkR3JIMDhXYUFqWVVTSHNu@103.115.17.193:443#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%5B5%5D
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn2.plumstatic.com:443?security=tls&type=ws&path=/ws&fp=chrome&encryption=none&sni=cdn2.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B53%5D
+vless://674a9b19-5c04-4041-a453-135d41eb8aae@support.zoom.us:80?path=/%40Mr_crazy_Heart_Hacker&security=none&encryption=none&host=LK-FREE.crazyhearthacker.store&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B100%5D
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@648bddt.fi25.nodegate.club:443?type=tcp&security=reality&fp=firefox&pbk=rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY&sid=2ded94f2e874a146&sni=648bddt.fi25.nodegate.club#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B107%5D
+hysteria2://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@138.124.241.81:443?sni=media.embrofree.org#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B65%5D
+hysteria2://7vM9qR2pL6xN4kT8@176.122.163.165:4433?sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1584%5D
+hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@134.122.137.141:443?sni=cn2.jp.fastline0927.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B97%5D
+hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444?sni=www.lovelive-anime.jp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1585%5D
