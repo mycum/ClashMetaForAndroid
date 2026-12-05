@@ -1,19 +1,21 @@
-# profile-title: 📦 Telegood Sing-box (ТОП-32 от 06.12.2026 01:49)
-# 🛡️ Verified Legacy: 15
-# 📊 Stats: Вход: 1572 | Пинг: 24 | >300KB/s: 15 | SB-Old: 2 | SB-HY: 14 | Clash: 15 | iOS: 13
+# profile-title: 📦 Telegood Sing-box (ТОП-32 от 06.12.2026 03:01)
+# 🛡️ Verified Legacy: 17
+# 📊 Stats: Вход: 1697 | Пинг: 29 | >300KB/s: 17 | SB-Old: 2 | SB-HY: 16 | Clash: 17 | iOS: 16
 
-hysteria2://2ec58858-976b-11ea-82ef-f23c9164ca5d@243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com:443?sni=243ebfd7-tpneo0-tph9hh-tng5.hk3.hyhuawei.com&path=%2f&allow_insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B321%5D
-vless://b20df7fd-d742-46c5-ac3e-849a56e812f6@88.216.70.70:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=app.streamru14.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B99%5D
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@43.110.53.59:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1294%5D
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@0ec80ag.se-p1.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&sid=95f0026670f74aee&sni=0ec80ag.se-p1.hopnode.icu&mode=gun&serviceName=cc7ad600b3af#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B82%5D
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.41.111:443?fp=firefox&insecure=1&sni=de.alderfield.apruxdomain.xyz#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B58%5D
-hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B70%5D
-hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@828b02bd-tpsyo0-tqgoxo-mv7m.hk3.hyhuawei.com:443/?sni=828b02bd-tpsyo0-tqgoxo-mv7m.hk3.hyhuawei.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B137%5D
-hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@1198e214-tpsyo0-tphxte-1h5u7.hk3.hyhuawei.com:443/?sni=1198e214-tpsyo0-tphxte-1h5u7.hk3.hyhuawei.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B208%5D
-hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com:443/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B284%5D
-hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B35%5D
-hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com:443/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B199%5D
-hysteria2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B294%5D
-hysteria2://ba64cdc5-c79a-326d-8e63-6903be8183a1@794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com:443/#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B333%5D
-hysteria2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@5880eef0-tpsyo0-tr7ru7-141tv.hk3.hyhuawei.com:443/?sni=5880eef0-tpsyo0-tr7ru7-141tv.hk3.hyhuawei.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B295%5D
-hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@199c2364-tpsyo0-tsdg75-tlhh.hk3.hyhuawei.com:443/?sni=199c2364-tpsyo0-tsdg75-tlhh.hk3.hyhuawei.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B285%5D
+vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?type=ws&headerType=none&host=gery.dimoby.ir&path=/WEbSOCKLET#%F0%9F%87%AE%F0%9F%87%B7%20Iran%20%5B2%5D
+hysteria2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B26%5D
+hysteria2://n4LKAxCqjIEyXchh@38.60.255.241:56001?sni=tk4.czzhkractqqakfzdmrgd.cc#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B33%5D
+hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@vpn2.line.sdcsduhsdhfgsdf.ru:443/?hop_interval=10&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B122%5D
+hysteria2://xk6WsLfUmjgMVWj2@130.94.75.187:46001?sni=gr-ln-1.nebulacloud.win#%F0%9F%87%AC%F0%9F%87%B7%20Greece%20%5B4%5D
+ss://YWVzLTEyOC1nY206VmsxWmlkM0NqeWJsODB2WUNXUGsvZz09@138.2.6.122:10001#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B30%5D
+vless://7c22b419-0b90-4cde-a197-88fc6a7aaeef@196.240.5.23:443?type=xhttp&security=tls&fp=firefox&sni=7c22b419.ferrin.uk&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B39%5D
+hysteria2://6CHcCacDTveNPhjB@130.94.101.25:46001?sni=mx-ln-1.nebulacloud.win#%F0%9F%87%B2%F0%9F%87%BD%20Mexico%20%5B1%5D
+hysteria2://MH6YVIqToskMt1U7@38.60.202.43:56001?sni=ae-1-d.nebulacloud.win#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%5B37%5D
+hysteria2://j4ROSolHugq7pnkd@38.54.45.100:56001?sni=ar2.nebulacloud.win#%F0%9F%87%A6%F0%9F%87%B7%20Argentina%20%5B1%5D
+hysteria2://dxL1oUkaznPwITHW@38.54.63.125:26001?sni=rsa-1.nebulacloud.win#%F0%9F%87%BF%F0%9F%87%A6%20South%20Africa%20%5B4%5D
+hysteria2://nromh1ylBybraOv3@130.94.6.56:26001?sni=vn-ln-1.nebulacloud.win#%F0%9F%87%BB%F0%9F%87%B3%20Vietnam%20%5B12%5D
+hysteria2://1E5wZlpKRVhGMYvU@38.54.4.64:56001?sni=kh3.nebulacloud.win#%F0%9F%87%B0%F0%9F%87%AD%20Cambodia%20%5B1%5D
+hysteria2://1dQPFo5Za75I44Q0@141.11.86.121:46001?sni=tw-akile-2.apcwjtnmuwembbfzmxqx.cc#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%5B19%5D
+hysteria2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@5880eef0-tpsyo0-tr7ru7-141tv.hk3.hyhuawei.com:443?insecure=1&sni=5880eef0-tpsyo0-tr7ru7-141tv.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B25%5D
+hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@82.148.20.95:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B477%5D
+hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com:443?sni=63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com&path=/&allow_insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B29%5D
