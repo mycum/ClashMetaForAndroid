@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 06.12.2026 06:43)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 06.12.2026 08:04)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 2014 | Пинг: 105 | >300KB/s: 63 | SB-Old: 32 | SB-HY: 32 | Clash: 32 | iOS: 16
+# 📊 Stats: Вход: 3501 | Пинг: 111 | >300KB/s: 45 | SB-Old: 32 | SB-HY: 32 | Clash: 32 | iOS: 16
 
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.26.10.228:80?encryption=none&security=none&type=ws&host=fi.dokhtarekhob.my.id&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1352%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.21.57.43:80?encryption=none&security=none&type=ws&host=fi.dokhtarekhob.my.id&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1232%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.18.2.2:80?encryption=none&security=none&type=ws&host=fi.dokhtarekhob.my.id&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1354%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@172.66.43.130:80?encryption=none&security=none&type=ws&host=fi.dokhtarekhob.my.id&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1351%5D
-vless://904fedc4-26bb-58e4-95a0-b0ace39115dc@185.229.9.157:444?alpn=http/1.1&encryption=none&fp=firefox&host=willowjournal.gazette.help&path=/white25-fresh-ws&security=tls&type=ws&sni=willowjournal.gazette.help#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B415%5D
-vless://927fc5e8-0f82-4975-ad9d-3240debc62d3@188.130.231.30:8508?flow=xtls-rprx-vision&security=tls&alpn=h2,http/1.1&fp=firefox&sni=sebocu.karzino-connected.com#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B367%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@172.67.188.168:80?encryption=none&security=none&type=ws&host=fi.dokhtarekhob.my.id&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1353%5D
-vless://252d0866-314c-41f9-8d3c-c5382b6b94e2@188.225.57.21:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=GzkoQKEBGMGtMRH_8YCF_tlllXc1Y2RtS3UVKTTniTE&security=reality&sid=b70a55acde153f58&type=raw&sni=gamefydota.world#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B418%5D
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@storage-finland.peregrine-sub.net:25353?flow=xtls-rprx-vision&security=reality&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&fp=firefox&type=raw&sni=storage-finland.peregrine-sub.net#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B14%5D
-vless://2e52995e-daf9-55cf-8040-117616f60ef5@8.6.112.0:443?security=tls&type=ws&host=pl1.v2less.site&path=/vless&sni=pl1.v2less.site&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1244%5D
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@165.22.87.79:443?security=tls&type=ws&path=/images&sni=0o3vr2n5k2.bpuk2026.top&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B86%5D
-vmess://eyJhZGQiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwiYWlkIjowLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoidmxlc3NlLmZzb253b24udGVjaCIsImlkIjoiMTEwMGI2MzItZDgyZi00NDI3LWFlNmItNjA4Y2JlYjQ4ZDQ2IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzIiwicGNzIjoiIiwicG9ydCI6ODA4MCwicHMiOiJcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEgR2VybWFueSBbMTc0XSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@77.239.98.161:443?security=tls&type=ws&path=/images&sni=0o3vr2n5k2.bpuk2026.top&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B79%5D
-vless://31db0105-2b73-4453-92d8-6ad5326aa26a@78.18.7.104:8443?security=tls&type=tcp&fp=firefox&flow=xtls-rprx-vision&sni=static.107.217.233.167.clients.your-server.de#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B179%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.192.62.7:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B153%5D
-vless://97e0173a-04cd-4854-ba6c-38e20556c5c3@ger.dimoby.ir:2053?path=/&security=tls&encryption=none&fp=chrome&type=ws&sni=ger.dimoby.ir#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B204%5D
+trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@185.86.147.170:24764?security=tls&alpn=h2,http/1.1&fp=firefox&sni=node1-sw.quickgo.cc#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B155%5D
+vless://252d0866-314c-41f9-8d3c-c5382b6b94e2@188.225.57.21:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=GzkoQKEBGMGtMRH_8YCF_tlllXc1Y2RtS3UVKTTniTE&security=reality&sid=b70a55acde153f58&type=raw&sni=gamefydota.world#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B145%5D
+trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@185.86.145.223:8449?security=tls&alpn=h2,http/1.1&fp=firefox&sni=sw-one.quickgo.cc#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B154%5D
+vless://de587e69-c294-4c6f-b529-0f40607b8838@dsafdsdfg.whitenw.net:12349?encryption=none&flow=xtls-rprx-vision&fp=safari&pbk=mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s&security=reality&sid=c9f29eea&spx=/&type=tcp&sni=ligastavok.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B112%5D
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?security=tls&alpn=http/1.1&fp=firefox&type=ws&path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357&encryption=none&sni=d.nehtar.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B293%5D
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@165.22.87.79:443?security=tls&type=ws&path=/images&fp=chrome&sni=0o3vr2n5k2.bpuk2026.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B100%5D
+vmess://eyJhZGQiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwiYWlkIjowLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoidmxlc3NlLmZzb253b24udGVjaCIsImlkIjoiMTEwMGI2MzItZDgyZi00NDI3LWFlNmItNjA4Y2JlYjQ4ZDQ2IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzIiwicGNzIjoiIiwicG9ydCI6ODA4MCwicHMiOiJcdWQ4M2NcdWRkZTlcdWQ4M2NcdWRkZWEgR2VybWFueSBbMTk5XSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
+vless://31db0105-2b73-4453-92d8-6ad5326aa26a@78.18.7.104:8443?security=tls&type=tcp&fp=firefox&flow=xtls-rprx-vision&sni=static.107.217.233.167.clients.your-server.de#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B202%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.192.62.7:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B143%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.79.238.216:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B251%5D
+vless://31db0105-2b73-4453-92d8-6ad5326aa26a@2.28.138.224:8443?security=tls&type=tcp&fp=firefox&flow=xtls-rprx-vision&sni=static.241.103.99.91.clients.your-server.de#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B200%5D
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@77.239.98.161:443?security=tls&type=ws&path=/images&fp=chrome&sni=0o3vr2n5k2.bpuk2026.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B68%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.14.247:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B255%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.41.122:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B61%5D
+hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@vpn.line.sdcsduhsdhfgsdf.ru:443/?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B147%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.170.221.76:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B60%5D
