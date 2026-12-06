@@ -1,15 +1,16 @@
-# profile-title: 📦 Telegood Sing-box (ТОП-32 от 06.12.2026 23:42)
-# 🛡️ Verified Legacy: 11
-# 📊 Stats: Вход: 1632 | Пинг: 18 | >300KB/s: 11 | SB-Old: 9 | SB-HY: 10 | Clash: 11 | iOS: 10
+# profile-title: 📦 Telegood Sing-box (ТОП-32 от 07.12.2026 00:54)
+# 🛡️ Verified Legacy: 12
+# 📊 Stats: Вход: 1720 | Пинг: 17 | >300KB/s: 12 | SB-Old: 8 | SB-HY: 12 | Clash: 12 | iOS: 12
 
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?type=httpupgrade&sni=render.com&host=xn--alspeedtest.net.onlinewebsite24.ir#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B985%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@162.159.135.42:80?encryption=none&security=none&type=ws&host=fi-edge-3.vn-f6fcec78.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%5B5%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.41.122:443#GB%20%F0%9F%87%AC%F0%9F%87%A7%20%5B7%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.18.2.2:80?encryption=none&security=none&type=ws&host=fi-edge-2.vn-a572f4f8.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B981%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@172.66.43.130:80?encryption=none&security=none&type=ws&host=fi-edge-3.vn-f6fcec78.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B983%5D
-vless://781d1198-acd2-4aa9-a823-6452b469a330@wallweb-f078.shipzo.tech:443?security=tls&fp=chrome&sni=wallweb-f078.shipzo.tech&type=ws&headerType=none&host=wallweb-f078.shipzo.tech&path=/vless#%F0%9F%87%AE%F0%9F%87%B3%20India%20%5B6%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.171.135.129:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B1%5D
-vless://6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d@129.225.195.40:443?security=tls&type=tcp&sni=oracle2.hdgame.top&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B61%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.77.67:443#%F0%9F%8C%90%20Anycast-IP%20%5B511%5D
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@47.89.193.25:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B963%5D
-vless://bce0bca0-e75a-466c-b660-911a0f656586@172808t.se1.nodegate.club:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=172808t.se1.nodegate.club&fp=firefox&pbk=lcRodK8vPxPqi7RU4DhHR8b9L_d9BNAr71RHgYL61TI&sid=2844c738feca59ad#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B36%5D
+vless://fa44c992-c27d-41b9-8831-2db3c7d5bacc@app.streamru19.net:443?encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=app.streamru19.net&type=tcp&fp=ios#%F0%9F%8C%80%20CYBERPORTAL%20%5B15%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.41.122:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B42%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?type=httpupgrade&sni=render.com&host=xn--alspeedtest.net.onlinewebsite24.ir#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1391%5D
+vless://781d1198-acd2-4aa9-a823-6452b469a330@wallweb-f078.shipzo.tech:443?security=tls&fp=chrome&sni=wallweb-f078.shipzo.tech&type=ws&headerType=none&host=wallweb-f078.shipzo.tech&path=/vless#%F0%9F%87%AE%F0%9F%87%B3%20India%20%5B60%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@3.9.13.148:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B44%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@18.132.194.203:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B41%5D
+vless://6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d@129.225.195.40:443?security=tls&type=tcp&sni=oracle2.hdgame.top&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B44%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@34.245.79.222:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B5%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@3.252.166.204:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B3%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.171.135.129:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B2%5D
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@upload.plumstatic.com:443?security=tls&type=ws&path=/ws&sni=upload.plumstatic.com&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1287%5D
+vless://fa44c992-c27d-41b9-8831-2db3c7d5bacc@app.streamru19.net:443?encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=app.streamru19.net&type=tcp&fp=edge#%F0%9F%8C%80%20CYBERPORTAL%20%5B13%5D
