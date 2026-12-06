@@ -1,27 +1,11 @@
-# profile-title: 📦 Telegood Sing-box (ТОП-32 от 06.12.2026 16:23)
-# 🛡️ Verified Legacy: 23
-# 📊 Stats: Вход: 2355 | Пинг: 51 | >300KB/s: 23 | SB-Old: 18 | SB-HY: 22 | Clash: 23 | iOS: 16
+# profile-title: 📦 Telegood Sing-box (ТОП-32 от 06.12.2026 17:37)
+# 🛡️ Verified Legacy: 7
+# 📊 Stats: Вход: 1942 | Пинг: 17 | >300KB/s: 7 | SB-Old: 5 | SB-HY: 6 | Clash: 7 | iOS: 5
 
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@audio.plumstatic.com:443?type=ws&path=/ws&security=tls&sni=audio.plumstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B39%5D
-trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@136.176.67.243:8443?security=tls&sni=fr.pipewer.com&alpn=http/1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B70%5D
-vless://fa44c992-c27d-41b9-8831-2db3c7d5bacc@app.streamru19.net:443?encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=app.streamru19.net&type=tcp&fp=edge#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20%5B19%5D
-trojan://2t19P7BWJYGjA-e6JWJre37YC4REvxuS@151.115.101.137:443?sni=static.24ip.me&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B38%5D
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?type=httpupgrade&sni=render.com&host=xn--alspeedtest.net.onlinewebsite24.ir#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2107%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.41.122:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B93%5D
-trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@185.141.60.248:8443?alpn=h2,http/1.1&fp=safari&security=tls&sni=bg.cloudload.org&type=tcp#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B6%5D
-vless://51d16b84-aa13-4150-9763-b2f517b4d776@onhit.shalanax.com:17490?security=tls&type=tcp&sni=www.microsoft.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B197%5D
-vless://ea4aec36-df85-4369-b8f1-1d8da83ab1c7@163.128.98.104:443?flow=xtls-rprx-vision&fp=safari&pbk=fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs&security=reality&sid=147ee475565ba91c&sni=www.apple.com&type=tcp#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B178%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpPQ2dKUzFlNHVpa2NOcHFpdTBoY2Yx@91.149.236.53:443#HK%20%F0%9F%87%AD%F0%9F%87%B0%20%5B1%5D
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@47.250.88.209:443#%F0%9F%87%B2%F0%9F%87%BE%20Malaysia%20%5B2%5D
-vless://90a0f8d2-8ea8-49c2-8216-85e73c2712c1@sg-sgp03.altare.global:26371?security=reality&pbk=mNLaLsFzsFstgiztKLVX7pfze7aNowGp_47NIFnCm14&sid=0492679d&fp=chrome&sni=www.microsoft.com&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B203%5D
-vless://2c366360-0333-4738-9423-6d5b378e3594@jl78lp.cf.877774.xyz:443?fp=chrome&host=jpa01.gg9901.uk&path=/images&security=tls&sni=jpa01.gg9901.uk&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B67%5D
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@206.1.101.220:25037?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw&sid=c25cd373738c2b47&sni=portal-usa.peregrine-sub.net#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B6%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmdWNrZnVja3hqcGdmdw@ipv4.ap-northeast-1.aws.proxy.moslb.com:8087#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B138%5D
-vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&type=tcp&security=reality&sni=4d4f0et.ee5.safetunn.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&spx=/#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B120%5D
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@audio.plumstatic.com:443?security=tls&type=ws&path=/ws&sni=audio.plumstatic.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B40%5D
-trojan://2t19P7BWJYGjA-e6JWJre37YC4REvxuS@151.115.101.137:443?type=tcp&sni=static.24ip.me&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B39%5D
-vless://fa44c992-c27d-41b9-8831-2db3c7d5bacc@app.streamru19.net:443?encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=app.streamru19.net&type=tcp&fp=ios#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20%5B21%5D
-trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?type=tcp&security=tls&fp=firefox&sni=fr.pipewer.com&alpn=http/1.1#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B69%5D
-vless://2c366360-0333-4738-9423-6d5b378e3594@jl78lp.cf.877774.xyz:443?host=jpa01.gg9901.uk&path=/images&security=tls&sni=jpa01.gg9901.uk&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B66%5D
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@portal-usa.peregrine-sub.net:25037?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=m7JF6O88EoPkM45KPMKxVz5mTzH94Mpv-bDH8bcFIxw&sid=c25cd373738c2b47&sni=portal-usa.peregrine-sub.net#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B8%5D
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@img2.plumstatic.com:443?security=tls&type=ws&path=/ws&sni=img2.plumstatic.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B36%5D
+vless://bce0bca0-e75a-466c-b660-911a0f656586@172808t.se1.nodegate.club:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=172808t.se1.nodegate.club&fp=firefox&pbk=lcRodK8vPxPqi7RU4DhHR8b9L_d9BNAr71RHgYL61TI&sid=2844c738feca59ad#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%AB%F0%9F%87%AE%20%5B5%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?type=httpupgrade&sni=render.com&host=xn--alspeedtest.net.onlinewebsite24.ir#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%5B14%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.41.122:443#%F0%9F%8C%90%20Anycast-IP%20%5B1400%5D
+vless://a9e2ac8b-4041-4444-9670-2a9208f590e5@185.178.208.140:443?alpn=http/1.1&encryption=none&fp=firefox&path=/api/v2/client/session/connect&security=tls&sni=cubeland.top&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2369%20%5B1%5D
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@47.89.193.25:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1280%5D
+vless://283118c4-c131-403f-95f4-6e077690fdd5@91.218.230.227:443?alpn=h2,http/1.1&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=polyarone.speedload.ru&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B194%5D
+vless://e5555899-058c-4cde-a522-b1af13c3334d@185.178.208.140:443?alpn=http/1.1&encryption=none&fp=firefox&path=/api/v2/client/session/connect&security=tls&sni=cubeland.top&type=ws#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%E2%80%94%20%2371%20%5B1%5D
