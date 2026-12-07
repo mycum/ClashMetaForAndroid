@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 07.12.2026 14:57)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 07.12.2026 16:14)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 2469 | Пинг: 98 | >300KB/s: 77 | SB-Old: 32 | SB-HY: 32 | Clash: 32 | iOS: 16
+# 📊 Stats: Вход: 2217 | Пинг: 85 | >300KB/s: 63 | SB-Old: 32 | SB-HY: 32 | Clash: 32 | iOS: 16
 
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.21.57.43:80?security=none&type=ws&path=/ws&host=fi-edge-1.vn-3465d4b6.workers.dev&encryption=none#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B36%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.18.2.2:80?encryption=none&security=none&type=ws&host=fi-edge-1.vn-3465d4b6.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1297%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.17.148.22:80?encryption=none&security=none&type=ws&host=fi-edge-1.vn-3465d4b6.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1364%5D
-vless://75cf3abc-2b5a-446b-aee5-7a9c1651bfbd@195.226.89.7:443?security=tls&type=ws&path=/DWIoio39dskd03dsj93f&encryption=none&sni=a8kvdfh1e6.eu3.flow.gripe&fp=chrome#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%AA%F0%9F%87%B8%20%5B1%5D
-vless://75cf3abc-2b5a-446b-aee5-7a9c1651bfbd@48.103.141.97:443?security=tls&type=ws&path=/DWIoio39dskd03dsj93f&encryption=none&sni=8o6z6e30dm.eu1.flow.gripe&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B56%5D
-vless://8f0b7c4e-5adb-4073-a8fe-fad6c67fd974@13.143.174.221:24535?security=tls&alpn=h2,http/1.1&fp=firefox&sni=swe.robot-vps.ru#%F0%9F%87%B8%F0%9F%87%AA%20AetrisVPN%20%5B1%5D
-vless://8bc73eae-38eb-4d6b-8a63-855d1aa14cfa@static.54.132.13.49.clients.your-server.de:8443?security=tls&type=raw&fp=chrome&flow=xtls-rprx-vision&sni=static.54.132.13.49.clients.your-server.de#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B171%5D
-vless://e70665b6-6fcd-4e8d-b9cf-cc39bd2ee5bc@50.7.120.205:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=uqhpqlij.failspace.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B73%5D
-trojan://LWu8e6StnEM9z40X5PeBNpX6nGr97ZD3@151.115.101.137:443?security=tls&fp=firefox&alpn=h2,http/1.1&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B39%5D
-vless://ac9f0c45-00a0-4a36-a0e9-8579b48e85f9@13.143.141.214:7443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=mebel.dombyt.org#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B54%5D
-vless://73615ac1-d383-4a53-a362-7de354de74ec@no-kskd.sys-api-gateway.net:443?type=tcp&headerType=none&security=reality&encryption=none&fp=firefox&pbk=bd0VK1_TB3sw52NoqfCwoeYnyQPNe-l75vMmhxdR-24&sid=1222&spx=/&flow=xtls-rprx-vision&sni=no-kskd.sys-api-gateway.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B127%5D
-vless://4e9c44d1-2bb1-4086-97fd-d9fe83d0ad86@185.81.129.98:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=XjsMuGCU_DqHu55ZG4OnAhbCo1nJi9iZOiJ3SsusORk&sid=1401362d6ee87a84&sni=lv10.conversiyalive.org#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%5B9%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2cmI2VXhVR1NDVE0xYy1HcnozUXlSYm5zanlubERidg@2.31.148.116:4444#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B152%5D
-vless://f321f73f-9e3f-4fed-a1a2-fa557e5de0f9@91.92.49.236:443?security=reality&fp=firefox&pbk=ClG6fvriBTK8donGsTlKusJ0dwRCgVDDTAGzAtZzJDY&sid=0194fcff4c551692&encryption=none&type=tcp&sni=waw2.projectcube.tech#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%B5%F0%9F%87%B1%20%5B2%5D
-vless://73615ac1-d383-4a53-a362-7de354de74ec@94.156.250.170:443?flow=xtls-rprx-vision&security=reality&fp=firefox&pbk=dBpUsT8Bl5zvMPonXgIJjSb1KGSSCu27XvIEGJX3rBg&sid=1121&sni=lon.sys-api-gateway.net#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%AC%F0%9F%87%A7%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.194.203:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B57%5D
+vless://75cf3abc-2b5a-446b-aee5-7a9c1651bfbd@195.226.89.7:443?security=tls&type=ws&path=/DWIoio39dskd03dsj93f&encryption=none&fp=chrome&sni=a8kvdfh1e6.eu3.flow.gripe#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B9%5D
+trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&type=tcp&sni=fr.pipewer.com&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B37%5D
+vless://75cf3abc-2b5a-446b-aee5-7a9c1651bfbd@48.103.141.97:443?security=tls&type=ws&path=/DWIoio39dskd03dsj93f&encryption=none&fp=chrome&sni=8o6z6e30dm.eu1.flow.gripe#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B66%5D
+vless://8f0b7c4e-5adb-4073-a8fe-fad6c67fd974@13.143.174.221:24535?security=tls&alpn=h2,http/1.1&fp=firefox&sni=swe.robot-vps.ru#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B33%5D
+vless://73615ac1-d383-4a53-a362-7de354de74ec@no-kskd.sys-api-gateway.net:443?type=tcp&headerType=none&security=reality&encryption=none&fp=firefox&pbk=bd0VK1_TB3sw52NoqfCwoeYnyQPNe-l75vMmhxdR-24&sid=1222&spx=/&flow=xtls-rprx-vision&sni=no-kskd.sys-api-gateway.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B120%5D
+vless://e70665b6-6fcd-4e8d-b9cf-cc39bd2ee5bc@50.7.120.205:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=uqhpqlij.failspace.top#%F0%9F%87%B3%F0%9F%87%B1%20AetrisVPN%20%5B4%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ@tr.subscriptionservice.ir:2089#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B24%5D
+vless://ac9f0c45-00a0-4a36-a0e9-8579b48e85f9@13.143.141.214:7443?type=raw&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=mebel.dombyt.org#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B58%5D
+trojan://LWu8e6StnEM9z40X5PeBNpX6nGr97ZD3@151.115.101.137:443?security=tls&fp=firefox&alpn=h2,http/1.1&sni=static.24ip.me#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B34%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.9.13.148:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B47%5D
+vless://73615ac1-d383-4a53-a362-7de354de74ec@185.91.126.17:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=dBpUsT8Bl5zvMPonXgIJjSb1KGSSCu27XvIEGJX3rBg&sid=1121&sni=kar.sys-api-gateway.net#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%5B14%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.194.203:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B46%5D
+hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#tg%3AVLESSFORU%20top%20ping%20%F0%9F%87%B3%F0%9F%87%B1%20%5B1%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.242.236.69:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B4%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.171.135.129:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B6%5D
+vless://73615ac1-d383-4a53-a362-7de354de74ec@tr-s2.sys-api-gateway.net:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=qbmlmej113Vp7mXJ4Z1F9iNina6bUvQ9qaj0G0UR73g&sid=1121&sni=tr-s2.sys-api-gateway.net#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%B9%F0%9F%87%B7%20%5B3%5D
