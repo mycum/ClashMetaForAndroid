@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 07.12.2026 12:20)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 07.12.2026 13:39)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 2953 | Пинг: 75 | >300KB/s: 58 | SB-Old: 32 | SB-HY: 32 | Clash: 32 | iOS: 16
+# 📊 Stats: Вход: 2708 | Пинг: 71 | >300KB/s: 52 | SB-Old: 32 | SB-HY: 32 | Clash: 32 | iOS: 16
 
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B142%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.18.2.2:80?encryption=none&security=none&type=ws&host=fi-edge-1.vn-3465d4b6.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1350%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@172.67.188.168:80?encryption=none&security=none&type=ws&host=fi-edge-2.vn-a572f4f8.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1419%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.21.57.43:80?encryption=none&security=none&type=ws&host=fi-edge-1.vn-3465d4b6.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1415%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@104.26.10.228:80?encryption=none&security=none&type=ws&host=fi-edge-2.vn-a572f4f8.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1417%5D
-vless://9f1d1576-30a9-4234-a268-0c9156abdb95@172.66.43.130:80?encryption=none&security=none&type=ws&host=fi-edge-3.vn-f6fcec78.workers.dev&path=/ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1352%5D
-vless://eb0bc4e6-1e55-443e-9a69-1902c256f04b@23.227.38.74:2053?encryption=none&fp=chrome&host=kAmRAN03-A130Yz-3.KAMRAn-03.WoRkers.deV&path=/&pcs=4CEA046FA01675E56865841FE5743E102FC822F2C36787860802EC238783FC63&security=tls&type=ws&sni=kAmRAN03-A130Yz-3.KAMRAn-03.WoRkers.deV#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B404%5D
-hysteria2://3c06424a-b414-4ccc-bc88-891c0f586624@ledgerorder.comparecarprices.org:443?security=tls&alpn=h3&sni=ledgerorder.comparecarprices.org#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B80%5D
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.17.21.111:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B143%5D
-vless://8f0b7c4e-5adb-4073-a8fe-fad6c67fd974@201.10.75.187:443?security=tls&alpn=http/1.1&fp=firefox&sni=game.teamit.cloud#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B93%5D
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.14.201.96:443?flow=xtls-rprx-vision&security=reality&fp=firefox&pbk=mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE&sid=470f6bb244a06faa&sni=c3b9d8t.fi7.nodegate.club#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B91%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.255.46:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B114%5D
-vless://9f2abb32-5245-4e3a-a027-e9cfd1f4a22e@50.7.95.222:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=app.streamru13.net#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B74%5D
-vless://8bc73eae-38eb-4d6b-8a63-855d1aa14cfa@49.13.132.54:8443?security=tls&type=tcp&fp=firefox&flow=xtls-rprx-vision&sni=static.54.132.13.49.clients.your-server.de#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B131%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.41.122:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B37%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.194.203:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B38%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B101%5D
+vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@fu.baiproxy.us.ci:2087?security=tls&fp=chrome&type=ws&headerType=none&host=fu.baiproxy.us.ci&path=/#%E6%9C%AA%E7%9F%A5_1207021053%20%5B1%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.17.21.111:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B102%5D
+vless://8bc73eae-38eb-4d6b-8a63-855d1aa14cfa@static.54.132.13.49.clients.your-server.de:8443?security=tls&type=raw&fp=chrome&flow=xtls-rprx-vision&sni=static.54.132.13.49.clients.your-server.de#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B159%5D
+vless://9f2abb32-5245-4e3a-a027-e9cfd1f4a22e@50.7.95.222:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=app.streamru13.net#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B63%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2cmI2VXhVR1NDVE0xYy1HcnozUXlSYm5zanlubERidg@2.31.148.116:4444#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B138%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpETU90Vk5lNlJPREY4a1JNTm16Q3J3@201.79.86.171:157#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B177%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.41.122:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B43%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.194.203:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B45%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.9.13.148:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B46%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.77.67:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B5%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.135.137:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B44%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.79.222:443#IE%20%F0%9F%87%AE%F0%9F%87%AA%20%5B2%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.171.135.129:443#%F0%9F%8C%90%20Anycast-IP%20%5B269%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.242.236.69:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B6%5D
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@drive-spain.peregrine-sub.net:25661?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&sni=drive-spain.peregrine-sub.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B172%5D
