@@ -1,11 +1,15 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 08.12.2026 01:56)
-# 🛡️ Verified Elite: 7
-# 📊 Stats: Вход: 1460 | Пинг: 24 | >300KB/s: 7 | SB-Old: 5 | SB-HY: 7 | Clash: 7 | iOS: 7
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 08.12.2026 03:12)
+# 🛡️ Verified Elite: 11
+# 📊 Stats: Вход: 1500 | Пинг: 17 | >300KB/s: 13 | SB-Old: 8 | SB-HY: 11 | Clash: 13 | iOS: 11
 
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?fp=firefox&sni=edge1.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B230%5D
-vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@openai.com:2095?type=ws&host=openapi.letmeshow.dpdns.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2054%5D
-vless://45e66283-51ea-4184-8104-bef27b73b989@92.243.66.216:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=reality&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&packetEncoding=xudp&sni=9a7c6ct.msk5.hopnode.icu#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B1%5D
-vless://9045d71f-4157-4cbd-a129-f7992926f4b6@xinxuanx.duckdns.org:58?host=xinxuanx.duckdns.org&path=/&security=none&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1020%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1MS1IY1hSaVFnLTBGeW9adFJwRm00TURwaVV0VVItTw@145.225.92.204:1080#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B155%5D
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?fp=firefox&sni=us.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B234%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.216.85.209:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B8%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQMWVFOE40dGxyZXA4dWR5S09Xd0puS2F6TlA3MHJuUQ@145.225.92.204:1080#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B131%5D
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?fp=firefox&sni=us.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B216%5D
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?fp=firefox&sni=edge1.oneokser.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B214%5D
+vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@cloudflare-dns.com:2095?security=none&type=ws&path=/&host=openapi.letmeshow.dpdns.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B992%5D
+vless://e8bc7c8c-835c-485c-844d-d6cec6d2d3b0@96.9.212.155:443?flow=xtls-rprx-vision&fp=chrome&pbk=2oBpjESCS0Np7XA3MbuPIsImBCZi-Cx3dO1zmuU-vkc&security=reality&sid=cf2d7ad45f0bca98&type=tcp&sni=www.microsoft.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B34%5D
+vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@developers.cloudflare.com:2095?type=ws&host=openapi.letmeshow.dpdns.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1119%5D
+vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@openai.com:2095?type=ws&host=openapi.letmeshow.dpdns.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1868%5D
+vless://9045d71f-4157-4cbd-a129-f7992926f4b6@xinxuanx.duckdns.org:58?host=xinxuanx.duckdns.org&path=/&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B994%5D
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFVuaXRlZCBTdGF0ZXMgWzg0M10iLCJhZGQiOiIxNzIuMjM2LjI1Mi4xNjIiLCJwb3J0Ijo0NDMsInR5cGUiOiJub25lIiwiaWQiOiJhN2UyNjU0NS0wZmI4LTRkNTAtOTRiYy0zNzQwZDU3YTMzZTgiLCJhaWQiOjAsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwiaG9zdCI6IiIsInRscyI6IiIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.216.85.209:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B7%5D
+hysteria2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?sni=www.cloudflare.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1100%5D
