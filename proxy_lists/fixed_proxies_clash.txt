@@ -1,16 +1,11 @@
-# profile-title: 🚀 Telegood Clash (ТОП-32 от 08.12.2026 00:46)
-# 🛡️ Verified Elite: 12
-# 📊 Stats: Вход: 1514 | Пинг: 19 | >300KB/s: 12 | SB-Old: 9 | SB-HY: 11 | Clash: 12 | iOS: 11
+# profile-title: 🚀 Telegood Clash (ТОП-32 от 08.12.2026 01:56)
+# 🛡️ Verified Elite: 7
+# 📊 Stats: Вход: 1460 | Пинг: 24 | >300KB/s: 7 | SB-Old: 5 | SB-HY: 7 | Clash: 7 | iOS: 7
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQMWVFOE40dGxyZXA4dWR5S09Xd0puS2F6TlA3MHJuUQ==@145.225.92.204:1080#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B268%5D
-vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@developers.cloudflare.com:2095?type=ws&host=openapi.letmeshow.dpdns.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1427%5D
-vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@openai.com:2095?type=ws&host=openapi.letmeshow.dpdns.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2148%5D
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVjXHVkODNjXHVkZGU3IFVuaXRlZCBLaW5nZG9tIFs1MF0iLCJhZGQiOiJ1azAxYS5hbnljby52aXAiLCJwb3J0IjoiNDQzIiwiaWQiOiI5MjQyZGRiMy00YjVjLTQ1MWUtODkwYS03ZDcyOTRhMjhmOGYiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6InRscyIsImFscG4iOiIiLCJzbmkiOiJ1azAxYS5hbnljby52aXAiLCJwYXRoIjoiL2NjTFMvZnNsZHNlXzE5Mi5tM3U4IiwiaG9zdCI6Ind3dy5iaW5nLmNvbSJ9
-vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@cloudflare-dns.com:2095?host=openapi.letmeshow.dpdns.org&path=/&security=none&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1425%5D
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?sni=us.oneokser.com&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B274%5D
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B270%5D
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFVuaXRlZCBTdGF0ZXMgWzEyMTZdIiwiYWRkIjoiMTcyLjIzNi4yNTIuMTYyIiwicG9ydCI6IjQ0MyIsInR5cGUiOiJub25lIiwiaWQiOiJhN2UyNjU0NS0wZmI4LTRkNTAtOTRiYy0zNzQwZDU3YTMzZTgiLCJhaWQiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJob3N0IjoiIiwidGxzIjoiIiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZX0=
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@54.216.85.209:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B2%5D
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@47.77.221.154:443#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1356%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1MS1IY1hSaVFnLTBGeW9adFJwRm00TURwaVV0VVItTw==@145.225.92.204:1080#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B267%5D
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVjXHVkODNjXHVkZGU3IFVuaXRlZCBLaW5nZG9tIFs1MV0iLCJhZGQiOiJ1azAxYS5hbnljby52aXAiLCJwb3J0Ijo0NDMsImlkIjoiOTI0MmRkYjMtNGI1Yy00NTFlLTg5MGEtN2Q3Mjk0YTI4ZjhmIiwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoiIiwidGxzIjoidGxzIiwiYWxwbiI6IiIsInNuaSI6InVrMDFhLmFueWNvLnZpcCIsInBhdGgiOiIvY2NMUy9mc2xkc2VfMTkyLm0zdTgiLCJob3N0Ijoid3d3LmJpbmcuY29tIiwiZnAiOiJjaHJvbWUifQ==
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B230%5D
+vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@openai.com:2095?type=ws&host=openapi.letmeshow.dpdns.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2054%5D
+vless://45e66283-51ea-4184-8104-bef27b73b989@92.243.66.216:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=9a7c6ct.msk5.hopnode.icu&fp=firefox&security=reality&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&packetEncoding=xudp#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B1%5D
+vless://9045d71f-4157-4cbd-a129-f7992926f4b6@xinxuanx.duckdns.org:58?host=xinxuanx.duckdns.org&path=/&security=none&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1020%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp1MS1IY1hSaVFnLTBGeW9adFJwRm00TURwaVV0VVItTw@145.225.92.204:1080#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B155%5D
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?sni=us.oneokser.com&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B234%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@54.216.85.209:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B8%5D
