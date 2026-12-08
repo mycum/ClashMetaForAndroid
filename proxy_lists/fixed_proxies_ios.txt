@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 08.12.2026 09:23)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 08.12.2026 10:43)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 2924 | Пинг: 89 | >300KB/s: 66 | SB-Old: 32 | SB-HY: 32 | Clash: 32 | iOS: 16
+# 📊 Stats: Вход: 2866 | Пинг: 69 | >300KB/s: 43 | SB-Old: 32 | SB-HY: 32 | Clash: 32 | iOS: 16
 
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1160%5D
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.17.21.111:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1159%5D
-vless://1c41daa8-7c4e-452e-8ec3-07692196d57e@160.5.219.150:8443?security=tls&alpn=http/1.1&type=ws&host=vk111-edge.maxleshax.icu&path=/edge/v1/connect&fp=chrome&sni=vk111-edge.maxleshax.icu#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B35%5D
-vless://c7910050-1c79-41db-a98f-1a7fb45c89c4@185.22.235.36:443?alpn=http/1.1&encryption=none&fp=edge&path=/api/v1/events&security=tls&type=ws&sni=admin4.veliknat.band#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B306%5D
-vless://3a1c700b-2516-45c6-a838-927f74a049f6@5.42.113.201:443?flow=xtls-rprx-vision&security=tls&alpn=h2,http/1.1&fp=ios&sni=zestycider.com#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B58%5D
-vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&security=reality&sid=2c88f347d4db6b6c&type=tcp&sni=9a7c6ct.msk5.hopnode.icu#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%5B2%5D
-vless://253efdda-9520-4064-b877-94519ec2f53c@48.102.49.137:18443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I&sid=197e9c7abe&fp=firefox&sni=godtech.musicboss.eu#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B219%5D
-trojan://O7F9vNndhp@46.173.17.131:443?security=tls&alpn=h2&type=tcp&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B89%5D
-vless://c63fbb55-fe82-482c-9b87-7d250ac58a39@185.178.208.140:443?alpn=http/1.1&encryption=none&fp=firefox&path=/api/v2/client/session/connect&security=tls&type=ws&sni=cubeland.top#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B212%5D
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?security=tls&alpn=http/1.1&fp=firefox&type=ws&path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357&encryption=none&sni=d.nehtar.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B225%5D
-hysteria2://4fe6b45f9f1a4556b3161ce716e7ebd3@217.199.254.76:443?fp=firefox&alpn=h3&sni=ru12.abyssguard.online#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B86%5D
-vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@fu.baiproxy.us.ci:2087?security=tls&fp=chrome&type=ws&headerType=none&host=fu.baiproxy.us.ci&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1840%5D
-vless://45e66283-51ea-4184-8104-bef27b73b989@714058t.ee4.hopnode.icu:443?flow=xtls-rprx-vision&fp=&pbk=HiXXJWUYioMARBcpnIDqPAUwpKJOYYno3u6Wc9lUsVc&security=reality&sid=bfcc65e82d079dd3&type=raw&sni=714058t.ee4.hopnode.icu#%F0%9F%87%AA%F0%9F%87%AA%20AetrisVPN%20%5B1%5D
-vless://27b1488b-770e-41cf-806a-3d6ca6ab7189@www.visa.com:2053?encryption=none&security=tls&fp=firefox&type=ws&host=126.twperfect.com&path=/vless-argo&sni=126.twperfect.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B847%5D
-hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@nl.angelinavpn.com:14443?sni=top8hs.online#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B2%5D
-hysteria2://6a54be24-0e4a-4f5d-868e-770485188fb4@189.74.106.169:54183?sni=api.nevelport.top#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B83%5D
+vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&security=reality&sid=2c88f347d4db6b6c&type=tcp&sni=9a7c6ct.msk5.hopnode.icu#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B273%5D
+vless://cc3fa73b-9971-4743-8990-d66ab5acf365@188.225.84.213:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM&security=reality&sid=4e61dc657dc27e0a&type=raw&sni=dzen.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B292%5D
+vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@fu.baiproxy.us.ci:2087?security=tls&fp=chrome&type=ws&headerType=none&host=fu.baiproxy.us.ci&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1948%5D
+vless://c63fbb55-fe82-482c-9b87-7d250ac58a39@185.178.208.140:443?alpn=http/1.1&encryption=none&fp=firefox&path=/api/v2/client/session/connect&security=tls&type=ws&sni=cubeland.top#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B208%5D
+vless://6916afe4-bf3c-4ca1-a33c-065bc1e86e5b@138.124.242.200:443?flow=xtls-rprx-vision&security=reality&fp=edge&pbk=L4msNGSxjg-U5G50jhllYU6We32oUfpW6CP9mVorS0I&sid=56c23c27453f80ee&encryption=none&type=tcp&sni=plnewl1.krusofiya.fun#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B32%5D
+vless://0bfd0641-299b-403a-870c-d486e7c5caa6@45.82.65.240:443?flow=xtls-rprx-vision&security=reality&fp=firefox&pbk=EBISh6QAVskJ_nvet-Qio9jS2yqxe9de6GMScYlbjhI&sid=226509f017e4c36d&sni=client-jfs99cgk.flyserv.xyz#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B9%5D
+hysteria2://9ee33b58-056f-403a-bca7-4949d8fd0e36@177.3.209.250:443?fp=firefox&alpn=h3&sni=buketmoi.online#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B15%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.224.208.106:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B29%5D
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@82.24.142.137:2087?path=/alfa-ws&security=tls&alpn=http/1.1&encryption=none&fp=chrome&type=ws&sni=alfa.82-24-142-137.sslip.io#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B66%5D
+vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?flow=xtls-rprx-vision&security=reality&fp=firefox&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&sid=227f99523234d6c5&sni=aa4de5t.se-p1.hopnode.icu#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B11%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.242.236.69:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B4%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.216.85.209:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B5%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@108.130.2.37:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B2%5D
+vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?type=tcp&security=reality&fp=firefox&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa&encryption=none&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B47%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@52.208.127.116:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B6%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.72.31:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B3%5D
