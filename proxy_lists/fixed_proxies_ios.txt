@@ -1,16 +1,15 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 08.12.2026 19:16)
-# 🛡️ Verified Elite: 12
-# 📊 Stats: Вход: 1533 | Пинг: 27 | >300KB/s: 13 | SB-Old: 4 | SB-HY: 13 | Clash: 13 | iOS: 12
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 08.12.2026 20:27)
+# 🛡️ Verified Elite: 11
+# 📊 Stats: Вход: 1563 | Пинг: 26 | >300KB/s: 12 | SB-Old: 2 | SB-HY: 11 | Clash: 12 | iOS: 11
 
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGU5XHVkODNjXHVkZGVhIEdlcm1hbnkgWzIyXSIsImFkZCI6IjM3LjIyMS45NC4yMzAiLCJwb3J0Ijo0NDU4MCwiaWQiOiIxYjRlZWEwNC1iMmNkLTQ0YzItYjI3NC1mZmY2MGI3NGE2ZDciLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
-hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@nl.angelinavpn.com:14443?sni=top8hs.online#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B66%5D
-vless://dda82e57-02c8-4d0b-9c6c-c2945e5509e5@kr.kefenhuimin.com:9001?security=reality&type=tcp&fp=chrome&sid=458ff70ea97eeac2&pbk=Ep_RxUq0kSY2xhXtVRHJNQPgl3V_T4UGhTzOYXVPQEk&encryption=none&sni=www.apple.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%5B13%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.188.83.244:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B28%5D
-hysteria2://ff664ac3-e1e8-4d3a-aa47-b76b89a1930e@tk-006.xiaoxiaobujidao.xyz:443?sni=tk-006.xiaoxiaobujidao.xyz#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B102%5D
-hysteria2://3ixaw517cxml1y9v@credit.last-man-app.tokenized.name:31506?alpn=h3&obfs=salamander&obfs-password=dk2hvmwv6shbvzji&sni=credit.last-man-app.tokenized.name#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B55%5D
-hysteria2://63c1fb21-3462-4c4a-ab3c-27bbe5c0ea6b@138.16.143.47:443?sni=ne13847.cdn-video.pro#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B11%5D
-hysteria2://d5b9b669-40f8-4cbb-9920-073e63301391@nl-hs.shelter-vpn.site:443?fp=chrome&sni=nl-hs.shelter-vpn.site#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B188%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.224.211.77:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B29%5D
-hysteria2://f5663893-3def-4202-9d91-3794710cb176@57.155.133.24:3488?sni=admin.blob.core.windows.net#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B126%5D
-hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.58.68:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B128%5D
-hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.215.138:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B129%5D
+hysteria2://f5663893-3def-4202-9d91-3794710cb176@57.155.133.24:3488?sni=admin.blob.core.windows.net#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%5B1%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.188.83.244:443#FR%20%F0%9F%87%AB%F0%9F%87%B7%20%5B4%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.210.22:443#FR%20%F0%9F%87%AB%F0%9F%87%B7%20%5B11%5D
+hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@18.143.172.78:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B72%5D
+hysteria2://d5b9b669-40f8-4cbb-9920-073e63301391@nl-hs.shelter-vpn.site:443?fp=chrome&sni=nl-hs.shelter-vpn.site#%F0%9F%87%A8%F0%9F%87%BE%20%D0%9A%D0%B8%D0%BF%D1%80%20%5B1%5D
+hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.58.68:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%5B3%5D
+hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.215.138:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%5B4%5D
+hysteria2://0d428835-f81a-4915-91bb-e450a4fafdf0@78.159.250.204:8444?fp=firefox&sni=o1.origincache.net#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%5B13%5D
+hysteria2://ff664ac3-e1e8-4d3a-aa47-b76b89a1930e@tk-006.xiaoxiaobujidao.xyz:443?sni=tk-006.xiaoxiaobujidao.xyz#%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F%20%5B1%5D
+hysteria2://63c1fb21-3462-4c4a-ab3c-27bbe5c0ea6b@ne13847.cdn-video.pro:443/?sni=ne13847.cdn-video.pro#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B14%5D
+hysteria2://d5b9b669-40f8-4cbb-9920-073e63301391@185.249.154.70:443?fp=firefox&alpn=h3&sni=nl-hs.shelter-vpn.site#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B12%5D
