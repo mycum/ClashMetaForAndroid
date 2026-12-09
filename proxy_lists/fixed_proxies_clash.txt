@@ -1,29 +1,19 @@
-# profile-title: 🚀 Telegood Clash (ТОП-32 от 09.12.2026 15:00)
-# 🛡️ Verified Elite: 25
-# 📊 Stats: Вход: 1942 | Пинг: 58 | >300KB/s: 25 | SB-Old: 17 | SB-HY: 25 | Clash: 25 | iOS: 16
+# profile-title: 🚀 Telegood Clash (ТОП-32 от 09.12.2026 16:12)
+# 🛡️ Verified Elite: 15
+# 📊 Stats: Вход: 1731 | Пинг: 32 | >300KB/s: 15 | SB-Old: 9 | SB-HY: 15 | Clash: 15 | iOS: 14
 
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.6.70:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B85%5D
-vless://645b4b57-d18c-4695-88b2-230e5cfef014@91.229.90.110:443?type=grpc&security=reality&fp=firefox&pbk=-EX_PWZtL9wJc8UumwCgSxjIdWmvEiugulmc14DBPTA&sid=f3f55ffc6e64e4c5&sni=bru1.piggy-videos.art&mode=gun&serviceName=api#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B154%5D
-vless://656823aa-f266-4698-b462-1c7d68076d14@18.173.205.64:443?path=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d2xs59pu74epaq.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2xs59pu74epaq.cloudfront.net#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%5B41%5D
-vless://656823aa-f266-4698-b462-1c7d68076d14@18.245.62.76:443?path=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d2a1gr4sy2alwn.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2a1gr4sy2alwn.cloudfront.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B78%5D
-vless://656823aa-f266-4698-b462-1c7d68076d14@18.64.46.166:443?path=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d2gxbug39qnklw.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2gxbug39qnklw.cloudfront.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B79%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.224.220.131:443#FR%20%F0%9F%87%AB%F0%9F%87%B7%20%5B3%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.188.83.244:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B32%5D
-vless://ce519fe7-8b39-45bf-b696-329fd74870b8@8746e2g.us14.hopnode.icu:443?fp=firefox&mode=gun&pbk=-mhMi9KZasWjBJ5e8QOckaF7lfLC5F6LR0OVddCvDg4&security=reality&serviceName=05d3b008236c&sid=6a77083161571ff5&sni=8746e2g.us14.hopnode.icu&type=grpc#%F0%9F%87%AC%F0%9F%87%A7%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%20%5B3%5D
+vless://656823aa-f266-4698-b462-1c7d68076d14@18.245.62.76:443?path=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d2a1gr4sy2alwn.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2a1gr4sy2alwn.cloudfront.net#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%5B44%5D
+vless://656823aa-f266-4698-b462-1c7d68076d14@18.173.205.64:443?path=/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=d2xs59pu74epaq.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d2xs59pu74epaq.cloudfront.net#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%5B38%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.224.220.131:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B32%5D
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@89.125.70.146:443?sni=sin1.nihaoschool.space&fp=firefox#%F0%9F%87%A6%F0%9F%87%AA%20%D0%9E%D0%90%D0%AD%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.216.112:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B27%5D
-vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@785834gd.ko.73.mo636.oo34.garluma.ir:3389?security=reality&fp=chrome&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&sni=www.hetzner.com&alpn=h3,h2,http/1.1&sid=9791feaccc1ca4d8#%F0%9F%87%A8%F0%9F%87%B4%20VL%20%D0%9A%D0%BE%D0%BB%D1%83%D0%BC%D0%B1%D0%B8%D1%8F%20%236113%20%5B1%5D
-vless://5156b999-b946-4d6f-a17f-91df2d1101dc@aws-hk.nekocloud.pw:54321?flow=xtls-rprx-vision&fp=ios&pbk=lUAIL2pckjRfQk11ttEJM4GWPp_h5VZK_c95eGxcBgs&security=reality&sid=28b45d31&sni=download-porter.hoyoverse.com&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B20%5D
+vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?encryption=none&type=ws&path=/worryfree&host=sg-vless-ws.bypass.id&sni=sg-vless-ws.bypass.id&allowInsecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B988%5D
+vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@785834gd.ko.73.mo636.oo34.garluma.ir:3389?security=reality&fp=chrome&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&sni=www.hetzner.com&alpn=h3,h2,http/1.1&sid=9791feaccc1ca4d8#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B236%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.210.22:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B20%5D
 hysteria2://e8a27311-179f-42a3-99b3-45bee8c9b9c3@206.223.84.181:42260?sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%5B7%5D
-vless://9045d71f-4157-4cbd-a129-f7992926f4b6@xinxuanx.duckdns.org:58?security=none&type=tcp&sni=xinxuanx.duckdns.org#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B48%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.210.22:443#%F0%9F%87%AB%F0%9F%87%B7%20AetrisVPN%20%5B3%5D
 hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F%20%5B1%5D
-hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.198:14443?sni=top8hs.online#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B56%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3b0hzTkQ4Z1Jub25va3lydzlHME5qZk92bWQ1SVdwc0VaWldLZkhZMmpN@38.207.142.92:3443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B18%5D
-hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.215.138:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC%20%D0%A1%D0%B8%D0%BD%D0%B3%D0%B0%D0%BF%D1%83%D1%80%20%5B1%5D
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFVuaXRlZCBTdGF0ZXMgWzU1MV0iLCJhZGQiOiIxNTQuOS4yNDkuNzciLCJwb3J0IjoiMjAyNDQiLCJpZCI6ImIwODVkOGU2LTQyYzEtNGQyNC05ZDg4LWY1NWVjNWI2ODg0MiIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIxNTQuOS4yNDkuNzciLCJwYXRoIjoiL2IwODVkOGU2IiwidGxzIjoiIiwic25pIjoiIiwiYWxwbiI6IiIsImZwIjoiIn0=
-vless://a0cbcae7-53b0-5972-a140-c896694207c2@142.111.17.243:443?security=reality&fp=firefox&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&sid=85338d3f6157600a&sni=www.microsoft.com#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%5B2%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTcmt0NjctUmVidWlsZC0yMDI2@67.209.189.197:443#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B16%5D
-hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.103:14443?sni=top8hs.online#%F0%9F%87%B8%F0%9F%87%AA%20%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%5B2%5D
-vless://a7db48c8-f072-4dac-ac17-32eb6f04d11d@196.240.125.237:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b18bb80.sirius.com.de&alpn=h2&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%2ACIDR%20%5B2%5D
-hysteria2://7415a863-b0db-4992-b262-5327735aad26@42.200.172.132:443?sni=www.78778m.cn#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B26%5D
+vless://9045d71f-4157-4cbd-a129-f7992926f4b6@xinxuanx.duckdns.org:58?security=none&type=tcp&sni=xinxuanx.duckdns.org#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B103%5D
+hy2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443?insecure=1&sni=xship.top#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B812%5D
+hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.215.138:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B44%5D
+vless://ce519fe7-8b39-45bf-b696-329fd74870b8@8746e2g.us14.hopnode.icu:443?fp=firefox&mode=gun&pbk=-mhMi9KZasWjBJ5e8QOckaF7lfLC5F6LR0OVddCvDg4&security=reality&serviceName=05d3b008236c&sid=6a77083161571ff5&sni=8746e2g.us14.hopnode.icu&type=grpc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B984%5D
+vless://a0cbcae7-53b0-5972-a140-c896694207c2@142.111.17.243:443?security=reality&fp=firefox&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&sid=85338d3f6157600a&sni=www.microsoft.com#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%5B1%5D
+hysteria2://https%3A%2F%2Fxship.2fa.cat@starlink-ft.251313.xyz:443/?sni=www.cloudflare.com&insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B813%5D
