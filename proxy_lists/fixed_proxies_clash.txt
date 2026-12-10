@@ -1,26 +1,22 @@
-# profile-title: 🚀 Telegood Clash (ТОП-32 от 10.12.2026 16:39)
-# 🛡️ Verified Elite: 22
-# 📊 Stats: Вход: 1743 | Пинг: 48 | >300KB/s: 22 | SB-Old: 12 | SB-HY: 17 | Clash: 22 | iOS: 16
+# profile-title: 🚀 Telegood Clash (ТОП-32 от 10.12.2026 17:49)
+# 🛡️ Verified Elite: 18
+# 📊 Stats: Вход: 1632 | Пинг: 41 | >300KB/s: 18 | SB-Old: 12 | SB-HY: 18 | Clash: 18 | iOS: 16
 
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.19.229.21:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1237%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.64.168:443#FR%20%F0%9F%87%AB%F0%9F%87%B7%20%5B5%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.241.13.130:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B2%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.6.70:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1270%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.19.229.21:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B17%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.253.222.125:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B10%5D
+hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:443?sni=status.kwaratskhelia.top&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%5B2%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1358%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.36.234.143:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B58%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.64.168:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B28%5D
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.194.72.172:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B1%5D
-hysteria2://vpn_8347589144_51_41073278@95.85.229.144:8444?sni=cf.ymni.org&fp=firefox&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B4%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@108.129.75.177:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B3%5D
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.24.200.94:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2403%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.87.213:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B9%5D
-vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?host=ds6fb3q8fg3nh.cloudfront.net&path=/put&security=none&type=ws#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B31%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.102.218:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B6%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.224.222.136:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B62%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.210.22:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B24%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.253.222.125:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B5%5D
-vless://c0f7f860-56ed-41c1-b40c-97eb2aad7856@coughed-gongs.freevideochats.org:443?encryption=none&type=xhttp&path=/&host=game.worldoftanks.com&mode=auto&security=reality&sni=game.worldoftanks.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B179%5D
-hysteria2://vpn_8347589144_51_41073278@64.188.83.71:8444?sni=cf.ymni.org&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B12%5D
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.6.70:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1231%5D
-vless://bb64b41e-e4f8-4ebd-a83d-310fb5543068@84.75.64.57:443?security=reality&sni=6ae0866f.fi23.hopnode.icu&fp=firefox&pbk=DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc&sid=235fd2228a7b1a19&packetEncoding=xudp#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B3%5D
-vless://b5bf9485-f066-448d-afb6-ad4a003573cd@46.250.252.14:2053?security=tls&sni=d-au6.mixerobxod.site&alpn=http/1.1&fp=firefox&type=ws&host=d-au6.mixerobxod.site&path=/e836aaccf195#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B11%5D
-vless://aaef5378-72de-463c-a9ef-c2aac7663b59@5.8.93.203:443?encryption=none&type=xhttp&path=/&host=worldoftanks.asia&mode=auto&security=reality&sni=worldoftanks.asia&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B172%5D
-vless://aaef5378-72de-463c-a9ef-c2aac7663b59@coughed-gongs.freevideochats.org:443?encryption=none&type=xhttp&path=/&host=worldoftanks.asia&mode=auto&security=reality&sni=worldoftanks.asia&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B178%5D
-vless://5e0023aa-6ecd-4c29-8d65-f2c8220a9ce0@coughed-gongs.freevideochats.org:443?encryption=none&type=xhttp&path=/&host=liggo.love&mode=auto&security=reality&sni=liggo.love&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B181%5D
-vless://5e0023aa-6ecd-4c29-8d65-f2c8220a9ce0@5.8.93.203:443?encryption=none&type=xhttp&path=/&host=liggo.love&mode=auto&security=reality&sni=liggo.love&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B174%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.241.13.130:443#IE%20%F0%9F%87%AE%F0%9F%87%AA%20%5B1%5D
+vless://04327ec5-354e-4122-bd4c-20b1f63abf03@185.178.208.167:443?encryption=none&fp=firefox&path=/live/profile/watch&security=tls&sni=edge-ingest.cyou&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B23%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.210.22:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B16%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.18.139.67:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1266%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@108.129.75.177:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B2%5D
+vmess://eyJhZGQiOiIzOC4yMDkuMTE1LjE4NyIsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwicG9ydCI6IjQxNzQwIiwic2N5IjoiYXV0byIsInYiOiIyIiwibmV0IjoicmF3IiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJub25lIiwicHMiOiJcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjggVW5pdGVkIFN0YXRlcyBbMTI1Ml0ifQ==
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@34.245.102.218:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B9%5D
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?host=ds6fb3q8fg3nh.cloudfront.net&path=/put&security=none&type=ws#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B170%5D
+hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.33:14443?sni=top8hs.online&allow_insecure=1#%F0%9F%8C%90%20Anycast-IP%20%5B28%5D
+vmess://eyJhZGQiOiIzOC4yMDkuMTE1LjE4NyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjQxNzQwLCJwcyI6Ilx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCBVbml0ZWQgU3RhdGVzIFsxMjUxXSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
