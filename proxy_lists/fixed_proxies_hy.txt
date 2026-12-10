@@ -1,22 +1,30 @@
-# profile-title: ⚡ Telegood Sing-box HY2 (ТОП-32 от 10.12.2026 17:49)
-# 🛡️ Verified Elite: 18
-# 📊 Stats: Вход: 1632 | Пинг: 41 | >300KB/s: 18 | SB-Old: 12 | SB-HY: 18 | Clash: 18 | iOS: 16
+# profile-title: ⚡ Telegood Sing-box HY2 (ТОП-32 от 10.12.2026 18:59)
+# 🛡️ Verified Elite: 26
+# 📊 Stats: Вход: 1586 | Пинг: 43 | >300KB/s: 27 | SB-Old: 18 | SB-HY: 26 | Clash: 27 | iOS: 16
 
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.6.70:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1270%5D
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.19.229.21:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B17%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.253.222.125:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B10%5D
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:443?fp=firefox&sni=status.kwaratskhelia.top#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%5B2%5D
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1358%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.36.234.143:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B58%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.64.168:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B28%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.18.139.67:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1241%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.90.120:2095?cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%0A++%22tcp%22%3A+%5B%0A++++%7B%22type%22%3A+%22fragment%22,+%22settings%22%3A+%7B%22packets%22%3A+%22tlshello%22,+%22lengths%22%3A+%5B%220%22,+%22104%22,+%221%22%5D,+%22delays%22%3A+%5B%220%22%5D,+%22maxSplit%22%3A+%220%22%7D%7D,%0A++++%7B%22type%22%3A+%22fragment%22,+%22settings%22%3A+%7B%22packets%22%3A+%221-1%22,+%22lengths%22%3A+%5B%22114%22,+%221%22%5D,+%22delays%22%3A+%5B%221%22%5D,+%22maxSplit%22%3A+%2211%22%7D%7D%0A++%5D%0A%7D&fp=chrome&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2349%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.77.84:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B112%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.247.235.173:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B9%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.13.61:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B31%5D
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.194.72.172:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.241.13.130:443#IE%20%F0%9F%87%AE%F0%9F%87%AA%20%5B1%5D
-vless://04327ec5-354e-4122-bd4c-20b1f63abf03@185.178.208.167:443?encryption=none&fp=firefox&path=/live/profile/watch&security=tls&type=ws&sni=edge-ingest.cyou#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B23%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.210.22:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B16%5D
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.18.139.67:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1266%5D
+vless://5610fd08-e16b-4ef2-899c-6399b4c3db00@109.122.249.117:4059?security=reality&type=tcp&fp=chrome&sid=0b7ed187&pbk=epURgfE1_eEZA7NfrZByiMygPoOkwTUwiyLtfctbp20&sni=www.nvidia.com#IR%20%F0%9F%87%AE%F0%9F%87%B7%20%5B1%5D
+hysteria2://559d806f-8143-441f-b785-ae61898ce88b@94.228.162.215:443?fp=firefox&sni=at-91-wo1n.another-new-tunel.site#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B4%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.36.234.143:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B55%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.35.164:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B28%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.244.172.79:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B3%5D
+vless://22b27094-74a2-4d75-a2df-8f405bd7a0b6@45.82.65.25:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=EBISh6QAVskJ_nvet-Qio9jS2yqxe9de6GMScYlbjhI&sid=226509f017e4c36d&sni=client-jfs99cgk.flyserv.xyz#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B203%5D
+hysteria2://trial_8347589144.-2CLvTX2Bkp3nq9EchamMGqo@104.171.133.50:443?pinSHA256=a481889b8f6e30b2eba807d9ff4d13c128ea1490c86eb4d8231e6a73dbf99308&sni=www.samsung.com#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B260%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.19.229.21:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1240%5D
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?host=ds6fb3q8fg3nh.cloudfront.net&path=/put&security=none&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1333%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.87.213:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B10%5D
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.6.70:2095?path=/&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1238%5D
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@108.129.75.177:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B2%5D
-vmess://eyJhZGQiOiIzOC4yMDkuMTE1LjE4NyIsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwicG9ydCI6NDE3NDAsInNjeSI6ImF1dG8iLCJ2IjoiMiIsIm5ldCI6InJhdyIsInR5cGUiOiJub25lIiwidGxzIjoibm9uZSIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFVuaXRlZCBTdGF0ZXMgWzEyNTJdIiwiYWlkIjowfQ==#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1252%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.102.218:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B9%5D
-vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?host=ds6fb3q8fg3nh.cloudfront.net&path=/put&security=none&type=ws#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B170%5D
-hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.33:14443?allow_insecure=1&sni=top8hs.online#%F0%9F%8C%90%20Anycast-IP%20%5B28%5D
-vmess://eyJhZGQiOiIzOC4yMDkuMTE1LjE4NyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjQxNzQwLCJwcyI6Ilx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCBVbml0ZWQgU3RhdGVzIFsxMjUxXSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1251%5D
+vmess://eyJhZGQiOiIzOC4yMDkuMTE1LjE4NyIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOjQxNzQwLCJwcyI6Ilx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCBVbml0ZWQgU3RhdGVzIFsxMDkxXSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1091%5D
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@188.114.99.137:80?security=&type=ws&path=/&host=sg2.encryzon.com&encryption=none&domain=sg2.encryzon.com&sni=sg2.encryzon.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2438%5D
+hysteria2://ae0bdd0d-4269-40df-a263-d3bbebb21ab0@135.149.36.252:3488?sni=admin.blob.core.windows.net#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B78%5D
+hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.103:14443?sni=top8hs.online#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B74%5D
+vless://bc4f0c67-f53b-579f-b555-43fdcc192f00@140.99.130.146:443?security=reality&fp=firefox&pbk=VZdSFLUPwTJf1EXfVYNOny9PZC3lwWDZ34Kk-GIgRkA&sid=58d26486e33eb62b&sni=sg01.ultahost.mirrorspeed.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B60%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.210.22:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B14%5D
+trojan://UX82473651@45.135.228.80:443?security=tls&sni=faithful-lemming.otter826.click&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B1%5D
+vmess://eyJhZGQiOiIzOC4yMDkuMTE1LjE4NyIsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwicG9ydCI6NDE3NDAsInNjeSI6ImF1dG8iLCJ2IjoiMiIsIm5ldCI6InJhdyIsInR5cGUiOiJub25lIiwidGxzIjoibm9uZSIsInBzIjoiXHVkODNjXHVkZGZhXHVkODNjXHVkZGY4IFVuaXRlZCBTdGF0ZXMgWzEwOTJdIiwiYWlkIjowfQ==#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1092%5D
