@@ -1,19 +1,30 @@
-# profile-title: 📦 Telegood Sing-box (ТОП-32 от 10.12.2026 22:29)
-# 🛡️ Verified Legacy: 15
-# 📊 Stats: Вход: 1466 | Пинг: 31 | >300KB/s: 15 | SB-Old: 11 | SB-HY: 14 | Clash: 15 | iOS: 14
+# profile-title: 📦 Telegood Sing-box (ТОП-32 от 10.12.2026 23:39)
+# 🛡️ Verified Legacy: 26
+# 📊 Stats: Вход: 1507 | Пинг: 46 | >300KB/s: 26 | SB-Old: 21 | SB-HY: 25 | Clash: 26 | iOS: 16
 
-vless://18016475-4410-4ba4-b8c9-ab0094b1b2f2@185.178.208.167:443?alpn=http/1.1&encryption=none&fp=firefox&path=/flow/&security=tls&sni=de.questlobby.com&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B45%5D
-vless://deb702c8-f697-4795-941e-88de2beb01a1@zirak.rojtan.org:2083?sni=jin2.rojtan.org&encryption=none&security=tls&type=ws&insecure=0&host=jin2.rojtan.org&path=/ava%3Djin2%262083&allowInsecure=0&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1182%5D
-vless://c57dfe75-f85d-45db-a59a-56ec1563ea84@65.109.182.74:8585?type=tcp&host=/?telegram@pirozi_argap@pirozi_argap#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B53%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.35.164:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B22%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.13.61:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B23%5D
+vless://e234d52d-b07a-4f49-91c4-dc704ee43c14@185.178.208.167:443?alpn=http/1.1&encryption=none&fp=firefox&path=/flow/&security=tls&sni=de.questlobby.com&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B46%5D
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@91.215.43.114:443?alpn=http/1.1&encryption=none&fp=firefox&host=uplink.session.stream-stars.org&path=/api/v4/media/stream/620b926127&security=tls&sni=uplink.session.stream-stars.org&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B197%5D
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?alpn=h3&pcs=70%3A11%3AD3%3AD0%3AD2%3AD1%3AF2%3A28%3A54%3A4F%3AFD%3A92%3AC1%3A4F%3A0D%3AC4%3AD0%3A11%3AA1%3AA3%3A68%3A2D%3A85%3AA7%3A1B%3A91%3A3D%3A16%3A1F%3AD4%3A1A%3A61&sni=www.godotengine.org#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B290%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.13.61:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B33%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.132.35.164:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B111%5D
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVjXHVkODNjXHVkZGU3IFVuaXRlZCBLaW5nZG9tIFszNl0iLCJhZGQiOiJ1azAxYS5hbnljby52aXAiLCJwb3J0IjoiNDQzIiwiaWQiOiI5MjQyZGRiMy00YjVjLTQ1MWUtODkwYS03ZDcyOTRhMjhmOGYiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6InRscyIsInNuaSI6InVrMDFhLmFueWNvLnZpcCIsInBhdGgiOiIvY2NMUy9mc2xkc2VfMTkyLm0zdTgiLCJob3N0Ijoid3d3LmJpbmcuY29tIn0=
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.194.72.172:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B1%5D
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.244.172.79:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B2%5D
-hysteria2://559d806f-8143-441f-b785-ae61898ce88b@94.228.162.215:443?sni=at-91-wo1n.another-new-tunel.site&fp=firefox#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B3%5D
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?security=none&type=ws&path=//worryfree&host=sg-vless-ws.bypass.id&packetEncoding=xudp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B984%5D
-hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@016e3bab-tpneo0-tpsg94-1jbj0.hk3.hyhuawei.com:443?sni=016e3bab-tpneo0-tpsg94-1jbj0.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B19%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@108.129.75.177:443#IE%20%F0%9F%87%AE%F0%9F%87%AA%20%5B1%5D
-vmess://eyJ2IjpudWxsLCJwcyI6Ilx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCBVbml0ZWQgU3RhdGVzIFsxMDA1XSIsImFkZCI6IjM4LjIwOS4xMTUuMTg3IiwicG9ydCI6NDE3NDAsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjpudWxsLCJob3N0IjoiIiwiYWxwbiI6bnVsbCwicGF0aCI6Ii8iLCJ0bHMiOiJub25lIiwic25pIjpudWxsLCJmcCI6bnVsbCwibmFtZSI6IlVTIFx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCB8IEBSYXlkaWthbHggfCA5MUNBNjgifQ==
-vless://a08fd772-52e0-408d-8f6a-dd2cfe73ba42@87.120.106.147:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=game.worldoftanks.com&host=game.worldoftanks.com&mode=auto#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B10%5D
-hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@1bae1871-tmm5c0-tpsg94-1jbj0.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B18%5D
-vmess://eyJhZGQiOiIzOC4yMDkuMTE1LjE4NyIsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwicG9ydCI6IjQxNzQwIiwic2N5IjoiYXV0byIsInYiOiIyIiwibmV0IjoicmF3IiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJub25lIiwicHMiOiJcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjggVW5pdGVkIFN0YXRlcyBbMTAwNl0ifQ==
+vless://09dd0c6e-2b84-3210-0efb-95942beee6bd@88.218.44.3:8443?fp=chrome&pbk=Nnpwm8dqFl9dlMJmg0M9G11vmgCKzNagFTn4tH4sWy4&security=reality&serviceName=TunService&sni=dl.kaspersky.com&type=grpc#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B17%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@13.135.169.13:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B25%5D
+vless://544153f7-5ec9-4a09-8653-8626228e4bba@198.44.20.198:443?flow=xtls-rprx-vision&fp=chrome&host=dl.google.com&path=/&pbk=yWk-xDcaFp4CS5ObmGBzMKFyl_O290-EIC7Xd_XywiA&security=reality&sni=dl.google.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1130%5D
+vless://7e3b4184-f063-4625-8686-9f7ff82818b5@90.156.218.126:18573?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&security=reality&sid=89e0494514ec&sni=www.oracle.com&type=raw#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B219%5D
+vless://09dd0c6e-2b84-3210-0efb-95942beee6bd@140.235.169.3:8443?fp=chrome&pbk=fCVnWVMTCS5fzMMTwk7EaBLlg4a2kAVDt2CG2jwobQ0&security=reality&serviceName=TunService&sni=download.nvidia.com&type=grpc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1073%5D
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B76%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.210.22:443#%F0%9F%87%AB%F0%9F%87%B7%20AetrisVPN%20%5B4%5D
+trojan://9ec9f3de-cb43-418e-9377-22e5e404c784@hkff.fzvip1.com:27110/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B4%5D
+hysteria2://ae0bdd0d-4269-40df-a263-d3bbebb21ab0@135.149.36.252:3488?sni=admin.blob.core.windows.net#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B92%5D
+hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@192d0be3-tpsyo0-tpsg94-1jbj0.hk3.hyhuawei.com:443/?sni=192d0be3-tpsyo0-tpsg94-1jbj0.hk3.hyhuawei.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B2%5D
+vmess://eyJhZGQiOiIzOC4yMDkuMTE1LjE4NyIsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwicG9ydCI6IjQxNzQwIiwic2N5IjoiYXV0byIsInYiOiIyIiwibmV0IjoicmF3IiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJub25lIiwicHMiOiJcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjggVW5pdGVkIFN0YXRlcyBbOTUzXSJ9
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@108.129.75.177:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B3%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.87.213:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B5%5D
+vless://a08fd772-52e0-408d-8f6a-dd2cfe73ba42@87.120.106.147:443?type=xhttp&security=reality&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&sni=game.worldoftanks.com&host=game.worldoftanks.com&mode=auto#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20%5B8%5D
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?host=ds6fb3q8fg3nh.cloudfront.net&path=/put&security=none&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1108%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.36.234.143:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B132%5D
+vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@folio198.illustrates.help:443?alpn=http/1.1&encryption=none&path=/api/editions/f198-de&security=tls&sni=folio198.illustrates.help&type=ws&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B10%5D
+vless://7e3b4184-f063-4625-8686-9f7ff82818b5@91.215.43.114:443?alpn=http/1.1&encryption=none&fp=firefox&host=uplink.session.stream-stars.org&path=/api/v4/media/stream/620b926127&security=tls&sni=uplink.session.stream-stars.org&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B198%5D
