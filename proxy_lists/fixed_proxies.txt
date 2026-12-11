@@ -1,11 +1,10 @@
-# profile-title: 📦 Telegood Sing-box (ТОП-32 от 12.12.2026 01:44)
-# 🛡️ Verified Legacy: 7
-# 📊 Stats: Вход: 1018 | Пинг: 11 | >300KB/s: 7 | SB-Old: 5 | SB-HY: 7 | Clash: 7 | iOS: 7
+# profile-title: 📦 Telegood Sing-box (ТОП-32 от 12.12.2026 02:49)
+# 🛡️ Verified Legacy: 6
+# 📊 Stats: Вход: 930 | Пинг: 9 | >300KB/s: 6 | SB-Old: 6 | SB-HY: 6 | Clash: 6 | iOS: 6
 
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?alpn=h3&pcs=70%3A11%3AD3%3AD0%3AD2%3AD1%3AF2%3A28%3A54%3A4F%3AFD%3A92%3AC1%3A4F%3A0D%3AC4%3AD0%3A11%3AA1%3AA3%3A68%3A2D%3A85%3AA7%3A1B%3A91%3A3D%3A16%3A1F%3AD4%3A1A%3A61&sni=www.godotengine.org#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B298%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.8.116.72:443#GB%20%F0%9F%87%AC%F0%9F%87%A7%20%5B3%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.74.52:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B30%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.244.172.79:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B4%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.241.13.130:443#%F0%9F%87%AE%F0%9F%87%AA%20AetrisVPN%20%5B1%5D
-vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?host=ds6fb3q8fg3nh.cloudfront.net&path=/put&security=none&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1181%5D
-hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B32%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.8.116.72:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B26%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.244.172.79:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B3%5D
+vless://1c5c61e1-af38-4424-a445-fe0f607de15c@aisplay.ais.co.th:80?host=ds6fb3q8fg3nh.cloudfront.net&path=/put&security=none&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1194%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.74.52:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B27%5D
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.15:5555#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B62%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.241.13.130:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B1%5D
