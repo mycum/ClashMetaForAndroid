@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 12.12.2026 13:38)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 12.12.2026 14:46)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 1537 | Пинг: 46 | >300KB/s: 34 | SB-Old: 31 | SB-HY: 32 | Clash: 32 | iOS: 16
+# 📊 Stats: Вход: 1282 | Пинг: 42 | >300KB/s: 28 | SB-Old: 25 | SB-HY: 28 | Clash: 28 | iOS: 16
 
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@45.132.178.181:443?flow=xtls-rprx-vision&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&security=reality&sid=ce4cd8d433634055&spx=/&type=tcp&sni=user-ru24.nfnpx.online#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%5B1%5D
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@176.109.108.223:443?flow=xtls-rprx-vision&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&security=reality&sid=ce4cd8d433634055&spx=/&type=tcp&sni=user-ru24.nfnpx.online#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B191%5D
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@dgmhuqm87ko3p.cloudfront.net:443?security=tls&fp=chrome&alpn=http/1.1&type=ws&headerType=none&host=dgmhuqm87ko3p.cloudfront.net&path=/&sni=dgmhuqm87ko3p.cloudfront.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2790%5D
-vless://2647a7d7-a909-44b4-a670-684620df1c3a@d2dxtqtyqwwoxb.cloudfront.net:443?security=tls&type=ws&path=/%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24//&alpn=http/1.1&fp=chrome&encryption=none&sni=d2dxtqtyqwwoxb.cloudfront.net#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B21%5D
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d1vz8dy683j0c3.cloudfront.net:443?fp=chrome&security=tls&type=ws&sni=d1vz8dy683j0c3.cloudfront.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2158%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.37.225.213:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B34%5D
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@45.132.178.181:443?flow=xtls-rprx-vision&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&security=reality&sid=ce4cd8d433634055&spx=/&type=tcp&sni=user-ru24.nfnpx.online#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B101%5D
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d1vz8dy683j0c3.cloudfront.net:443?path=/&security=tls&type=ws&sni=d1vz8dy683j0c3.cloudfront.net&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1492%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.196.125.99:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B73%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.77.41:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B5%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.181.166.81:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B32%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.244.187.159:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B6%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.9.165.54:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B25%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@51.44.212.114:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B31%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.177.221.187:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B22%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.75.169:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B29%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.1.129:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B1%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@108.131.68.131:443#IE%20%F0%9F%87%AE%F0%9F%87%AA%20%5B2%5D
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@38.180.107.86:443?flow=xtls-rprx-vision&fp=firefox&pbk=Htx9Re2gBblCZqaCrR1JRhoF8Rrb65Sr55mv1tvtLk8&security=reality&sid=9e55e3e90b846539&type=raw&sni=sg1.nfnpx.online#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B44%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.37.225.213:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B27%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.240.190.51:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B3%5D
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.252.125.160:443#IE%20%F0%9F%87%AE%F0%9F%87%AA%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.177.221.187:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B28%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.75.169:443#FR%20%F0%9F%87%AB%F0%9F%87%B7%20%5B2%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@51.44.212.114:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B36%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.95.41:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B38%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.236.226.83:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B35%5D
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@38.180.107.86:443?flow=xtls-rprx-vision&fp=firefox&pbk=Htx9Re2gBblCZqaCrR1JRhoF8Rrb65Sr55mv1tvtLk8&security=reality&sid=9e55e3e90b846539&type=raw&sni=sg1.nfnpx.online#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B51%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.240.190.51:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B4%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.9.165.54:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B31%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.36.244.180:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B47%5D
