@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 15.12.2026 10:27)
+# profile-title: 🍎 Telegood VPN iOS (ТОП-16 от 15.12.2026 11:45)
 # 🛡️ Verified Elite: 16
-# 📊 Stats: Вход: 3350 | Пинг: 110 | >300KB/s: 71 | SB-Old: 32 | SB-HY: 32 | Clash: 32 | iOS: 16
+# 📊 Stats: Вход: 2649 | Пинг: 64 | >300KB/s: 33 | SB-Old: 23 | SB-HY: 31 | Clash: 32 | iOS: 16
 
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.17.21.111:2095?type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&sni=render.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B148%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@168.113.254.116:443?flow=xtls-rprx-vision&security=reality&fp=firefox&pbk=MvxCrNQO9y3TSPPJH39K8i5TMF5yZqs_gNYw0Ggw7C8&sid=168538ae3a60b63a&sni=sbmicro463.alexdjane.am#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B220%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@82.202.158.206:443?encryption=none&flow=xtls-rprx-vision&security=reality&pbk=3u4bsA0cH_U-vSmSVigZ94GWNZKxwwOueEdxQEX3pGQ&sid=33555963a3cf6a63&fp=chrome&type=tcp&sni=sbmicro511.gangtype.com#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B226%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@89.110.90.208:443?flow=xtls-rprx-vision&security=reality&fp=chrome&pbk=WOY0BpffH3brpr5pR9kr0nAFMrV1qpFc7tMZRIiAYzE&sid=329fc4bb045a6833&sni=rumicro295.grizpliz.am#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B792%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@94.103.83.238:443?flow=xtls-rprx-vision&security=reality&fp=chrome&pbk=va5GjfWYXmPPoHdGXsh9OaVqDhkglGQwI25KUhjfCi4&sid=a5e6b09c34e9397f&sni=rumicro426.grizpliz.am#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B167%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@168.113.253.100:443?flow=xtls-rprx-vision&security=reality&fp=chrome&pbk=l8C7mzG-AWY9XvmkRWt4-IQUInolbzh8HhvyzP6gNhg&sid=c38fac87633f90e7&sni=sbmicro237.grizpliz.am#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B154%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@89.110.95.87:443?encryption=none&flow=xtls-rprx-vision&security=reality&pbk=M0Ct0XYjTuJ0-R14lz8R5bsgd6_ZCeU-g4DLK47veig&sid=7950dcba790c3f33&fp=chrome&type=tcp&sni=rumicro326.grizpliz.am#%F0%9F%8C%90%20Anycast-IP%20%5B26%5D
-vless://950fd4e4-b7ca-490a-83e6-60d136b5d816@89.208.197.185:443?security=tls&alpn=http/1.1&fp=firefox&type=ws&host=maple185.aldercraft.top&path=/api/maple/m185-fi&sni=maple185.aldercraft.top#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B76%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@83.217.213.99:443?encryption=none&flow=xtls-rprx-vision&security=reality&pbk=aGwELnu1ODCqHDdPZ1rWMg4vbd-h2e5exYGl_-zfK2U&sid=cf3d1ff327749ad3&fp=firefox&type=tcp&sni=rumicro574.richhoodfoc.com#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B162%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@83.217.214.43:443?flow=xtls-rprx-vision&security=reality&fp=chrome&pbk=h2FT5ZBCL2HtM7xNInjKoxfQftrJ9SzqwdUQMLabNCI&sid=df27f20555a88141&sni=rumicro391.grizpliz.am#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B229%5D
-vless://91c53849-4d74-44d8-8a34-289c6056b13f@95.129.236.121:443?alpn=http/1.1&encryption=none&fp=firefox&path=/gateway/v1/ws/f9fd2d0e43584196b71f8a8e8a0800da&security=tls&type=ws&sni=secret.victoriamet.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B389%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@85.198.109.127:443?encryption=none&flow=xtls-rprx-vision&security=reality&pbk=ryFJOgKCq6_852RYj6hHrXQhnrM8oTAJcZdR-Dqx6AY&sid=32208694214f95e5&fp=chrome&type=tcp&sni=rumicro324.grizpliz.am#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B163%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@89.110.89.53:443?flow=xtls-rprx-vision&security=reality&fp=firefox&pbk=zlx-LzkgpA_zdY3qv0sRJz8AaXc2aso1dFbUb_lSQFI&sid=88d1af2ba1bb9674&sni=rumicro323.grizpliz.am#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B164%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@176.123.165.226:443?flow=xtls-rprx-vision&security=reality&fp=chrome&pbk=1vBP8HprR4gjb_MbI0YTK9lRYMYq5-v7vVV0t2w1oTE&sid=5f76d26270fc313f&encryption=none&type=tcp&sni=sbmicro483.alexdjane.am#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B156%5D
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@186.246.9.81:443?flow=xtls-rprx-vision&security=reality&fp=chrome&pbk=Q5Qr9LhQm95xObYLKj51CstuxwzM1fIoNZGOycI5bCo&sid=7f5c55346d22b0c4&encryption=none&type=tcp&sni=rumicro438.grizpliz.am#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B159%5D
-vless://804a5943-d73a-4961-aebc-aa73c8d6515c@196.196.204.171:443?flow=xtls-rprx-vision&fp=firefox&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&security=reality&sid=e4df9a46ae4246b7&type=tcp&sni=f0d6a8t.fi11.hopnode.icu#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B20%5D
+hysteria2://8347590f78eb653c4330250922c197753c540a24fc77a3e5f58b6aa2d6ba1bb2@172.238.243.254:31443?obfs=salamander&obfs-password=6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD&sni=api.push.apple.com#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B42%5D
+hysteria2://8a6a0d805a50981c28c76a6b106fc44faa694e1518288684c0aa56caa5963aa9@172.238.243.174:31443?obfs=salamander&obfs-password=6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD&sni=api.push.apple.com#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B41%5D
+hysteria2://0d40bda377e5ac8c637a63876585f25d04a0bea83fbd3d6681415c3ba292fdf4@172.234.113.118:31443?obfs=salamander&obfs-password=6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD&sni=api.push.apple.com#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B39%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.79.231.35:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B139%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.185.110.115:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B138%5D
+vless://c652df52-2136-4826-beed-3906dd419a46@83.168.122.242:443?alpn=http/1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&type=tcp&sni=pine-cabinet-l26.river-fishing.org#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B40%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@63.183.209.217:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B140%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.49.116:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B197%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.39.158.181:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B78%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.163.148:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20%5B1%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.240.254:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B196%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.38.46.30:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B75%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@51.44.165.46:443#%F0%9F%8C%90%20Anycast-IP%20%5B57%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.243.251.175:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B6%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@52.17.41.3:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B3%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@3.252.189.28:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B2%5D
