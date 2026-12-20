@@ -1,14 +1,9 @@
-# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 21.12.2026 00:44)
-# 🧭 Happ iOS compatibility ranked: 10
-# 📊 Stats: Вход: 3912 | Пинг: 71 | >=200KB/s: 59 | SB-Old: 10 | SB-HY: 32 | v2rayN/Happ: 20 | Happ-iOS: 10
+# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 21.12.2026 02:10)
+# 🧭 Happ iOS compatibility ranked: 5
+# 📊 Stats: Вход: 3721 | Пинг: 67 | >=200KB/s: 52 | SB-Old: 4 | SB-HY: 32 | v2rayN/Happ: 15 | Happ-iOS: 5
 
-vless://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.117:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=erast-gold.ru&pbk=mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE&sid=737ab25e7b629964&fp=firefox#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%B8%F0%9F%87%AC
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptWFVsQWIya2VrdFBuczBUaGJDUG1B@sg.sth-outline.giize.com:1081#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B48%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.37.239.25:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B204%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bWI2S2VHU0VnVnEvcndFWDRDdGpyV0VMT2VwZHNnQm9qWnlXd1ErUCtoTT0@3.250.10.240:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B7%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.170.102:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B206%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6YmQ1T3dpVVZ0ekRFaktnNjd6K1BMMmcvdHo4a1psVjcvUHVneWRiS3VFQT0@3.250.41.2:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B4%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6N0hzdHVBSzMrbnZZSXJJRVBoZnFYNFhaL2RaZzEranBlZ3NBNDRDWWZNST0@54.247.42.13:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B6%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6T084MTdRV0hNaXo1SjBmN0NPemlKaU94bm4wb0xIcm14blNtRndCaVkydz0@34.244.242.42:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B5%5D
-vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@www.epicgames.com:2095?type=ws&security=none&host=openapi.megaspeec.dpdns.org&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B61%5D
-vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@www.epicgames.com:2095?type=ws&security=none&host=openapi.hyperspeed.dpdns.org&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B60%5D
+vless://8dd211ac-fc8c-4adb-b028-97e977384a14@157.228.134.215:8453?security=tls&sni=neo.fastnet-secure.com&alpn=h2&fp=firefox&type=grpc&serviceName=vless-grpc-dehz2&mode=multi#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B185%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptWFVsQWIya2VrdFBuczBUaGJDUG1B@sg.sth-outline.giize.com:1081#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B145%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.171.170.102:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B281%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.37.239.25:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B191%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6T084MTdRV0hNaXo1SjBmN0NPemlKaU94bm4wb0xIcm14blNtRndCaVkydz0@34.244.242.42:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B1%5D
