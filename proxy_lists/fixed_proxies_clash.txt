@@ -1,36 +1,36 @@
-# profile-title: 🚀 Telegood v2rayN / Happ Android (ТОП-32 от 23.12.2026 05:24)
+# profile-title: 🚀 Telegood v2rayN / Happ Android (ТОП-32 от 23.12.2026 07:21)
 # 🧭 Xray compatibility ranked: 32
-# 📊 Stats: Вход: 4677 | Пинг: 86 | >=200KB/s: 78 | SB-Old: 32 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
+# 📊 Stats: Вход: 4939 | Пинг: 89 | >=200KB/s: 67 | SB-Old: 32 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
 
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B4%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.115.10:443?flow=xtls-rprx-vision&security=reality&sni=api.erlenwiese.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B4%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@45.128.131.24:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B155%5D
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.20.16:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B2%F0%9F%87%BD%20Mexico%20%5B14%5D
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.20.25:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B2%F0%9F%87%BD%20Mexico%20%5B12%5D
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.13.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B5%F0%9F%87%AA%20Peru%20%5B1%5D
-vless://a040a590-d396-4633-aa34-bdf4c3087a71@5889fet.es18.fenwould.pics:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Mc4_vLcI7iVeW9w64qZpcbuF0Deq8fl1paj-UwSgS1U&sid=39437118b75c6fdd&sni=5889fet.es18.fenwould.pics#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B43%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.115.10:443?flow=xtls-rprx-vision&security=reality&sni=api.erlenwiese.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B3%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B5%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@45.128.131.24:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B154%5D
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.20.25:52014?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com#%F0%9F%87%B2%F0%9F%87%BD%20Mexico%20%5B13%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.115.10:443?flow=xtls-rprx-vision&security=reality&sni=api.erlenwiese.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B2%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@45.128.131.24:443?flow=xtls-rprx-vision&security=reality&sni=blueridgelink.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B152%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B6%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.115.10:443?flow=xtls-rprx-vision&security=reality&sni=api.erlenwiese.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=safari#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B5%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B7%5D
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.117.42:443?flow=xtls-rprx-vision&security=reality&sni=riveloire.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B8%5D
-vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@d2bd69g.de7.corvelin.icu:443?type=grpc&security=reality&serviceName=c6169bcbcff1&sni=d2bd69g.de7.corvelin.icu&fp=firefox&pbk=UqxMdZ05_ZNjzjI9pv2x1PChwpeYBAAU71uaOm4BZAo&sid=6e8f5bdb8a02461f&spx=/&encryption=none#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B5%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.153:19999#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B381%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.252.128.27:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B870%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1766%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1764%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.153:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1763%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@50.3.39.63:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1767%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.99:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1757%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.81:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1760%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.90:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1761%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1759%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1762%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.117:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1758%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6d1p6N2dvU3pPV2FMdmZUTXRYY2ZrQ21zWHBSSkE2MHlsNlJlbzhVektNbz0@108.129.170.145:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B17%5D
+vless://2c6a3a26-6971-4011-8f09-3caa3338d775@app-twr-5.worlds-aii-agents.com:443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&sni=assets-twr-5.worlds-aii-agents.com&pbk=NB0dUNUoBhdQpIxh4u2H9lVfeLZnqWCmMQzwfWXELX0&sid=9df11200c6c70f3b&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B38%5D
+vless://2c6a3a26-6971-4011-8f09-3caa3338d775@89.223.68.42:443?flow=xtls-rprx-vision&security=reality&sni=assets-twr-5.worlds-aii-agents.com&pbk=NB0dUNUoBhdQpIxh4u2H9lVfeLZnqWCmMQzwfWXELX0&sid=9df11200c6c70f3b&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B32%5D
+vless://2c6a3a26-6971-4011-8f09-3caa3338d775@89.223.68.42:443?flow=xtls-rprx-vision&security=reality&sni=assets-twr-5.worlds-aii-agents.com&pbk=NB0dUNUoBhdQpIxh4u2H9lVfeLZnqWCmMQzwfWXELX0&sid=9df11200c6c70f3b&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B31%5D
+vless://2c6a3a26-6971-4011-8f09-3caa3338d775@89.223.68.42:443?flow=xtls-rprx-vision&security=reality&sni=assets-twr-5.worlds-aii-agents.com&pbk=NB0dUNUoBhdQpIxh4u2H9lVfeLZnqWCmMQzwfWXELX0&sid=9df11200c6c70f3b&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B33%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.180:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2010%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.153:19999#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B341%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2018%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.153:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1360%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2017%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@50.3.39.63:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B924%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.81:19999#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B12%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.99:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2011%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.117:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2012%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.252.128.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2019%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.63:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1352%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.252.128.27:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B863%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2013%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2016%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.90:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2014%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.99:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2015%5D
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.135:5555#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%5B10%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@13.40.148.99:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B373%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.188.78.162:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B73%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.169.167.139:443#%F0%9F%87%A9%F0%9F%87%AA%20AetrisVPN%20%5B1%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.175.134.222:443#GB%20%F0%9F%87%AC%F0%9F%87%A7%20%5B10%5D
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dWRHeWp3SE9TdlV5UGVhc1ZPeHN1NTk2d2E4NkFGdC85eEdZMUVmSTIrYz0@63.33.189.45:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B19%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6djk3SHo1ZWRpSHAyQnJKY3E1VmtubjEwWHc2dy9Mei9xN3hRMysvbUNqOD0@54.195.167.96:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B21%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6a21xNnpsc0V5b1hBa3FMczJTektMNzFTbGpZMlpLTmJkQXMvdGgreTNpbz0@108.133.99.62:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B8%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Zm04Q0w1anlaTTlydDlQVzFCTFpqVlFVdmh0bTVmWm8wdjliRm40RVl3Zz0@34.243.61.14:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B10%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bWtMRXlzOHJnZjhlUGZFQVByZ09UOWtEdWRPZWpMVnlBQ1V1R2NsenBERT0@54.247.203.32:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B17%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6azhuSkRXS0JvbmVSRlhvaHh5dWxhM0JzUXRaWXRFVWZ3ODVlL3FvZTBGST0@18.202.221.143:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B15%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6NHJDWHczYlFiN0lreG8zMDYyc0tOanZFeE5GM3F0QzdJWnpEcW9MZzBGOD0@52.50.111.244:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B18%5D
