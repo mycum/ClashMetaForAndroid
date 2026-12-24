@@ -1,36 +1,36 @@
-# profile-title: 📦 Telegood Sing-box (ТОП-32 от 24.12.2026 07:03)
+# profile-title: 📦 Telegood Sing-box (ТОП-32 от 24.12.2026 09:07)
 # 🛡️ Verified Custom Sing-box: 32
-# 📊 Stats: Вход: 5032 | Пинг: 66 | >=200KB/s: 58 | SB-Old: 32 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
+# 📊 Stats: Вход: 6033 | Пинг: 95 | >=200KB/s: 74 | SB-Old: 32 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
 
-hysteria2://d70cb80619188015a82441dcc1d7db6e442172b7c77fa28882be49d5a5dc479c@172.232.136.49:31443?obfs=salamander&obfs-password=6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD&sni=api.push.apple.com#%F0%9F%87%B8%F0%9F%87%AA%20%5B1%5D
-hysteria2://5ce9b619-d6bb-4681-88cf-7df615bf0c1e@157.180.7.55:25285?insecure=1&sni=www.bing.com#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B56%5D
-vless://231feefb-a936-42f1-8d30-1fe424a7fb2c@48.103.126.9:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8&sid=d9b3397494a1eece&sni=wavecove.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B10%5D
-hysteria2://28b48446ccb714a831ed40b9dbd845e9@172.238.232.135:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B129%5D
-vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGViXHVkODNjXHVkZGY3IEZyYW5jZSBbOTFdIiwiYWRkIjoiMTc4LjkzLjkxLjE3IiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsImZwIjoiY2hyb21lIn0=#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B91%5D
-hysteria2://28b48446ccb714a831ed40b9dbd845e9@172.238.225.129:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B130%5D
-hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.125:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B132%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.135.28.130:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B108%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@52.47.208.173:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B72%5D
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.242.241:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.39.160.142:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B69%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SkwxVjc0STVuZEw4TnNRWENWeE0wL1o4OUxtT3JsYTBoS294d3dqbnhZZz0@108.131.215.144:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B14%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.170.86.246:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B99%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.235.50:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B100%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6YTAzMkxnTnlhWmMzRGxKRFpEVkkzYThFOTFrUzhNODE1Q1lGdjFaK2xKTT0@3.252.124.215:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B11%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6d3FRWkRnb2xCb3Irdi9xNVlsdzF0eVRKUXFSeHA1cWtIK1lSY1pBTkJHST0@34.241.165.3:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B17%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6S05scjhDZUFxTzFrTmlmeUlRMjVTazJabFFMWTRpb1pjZXBHMFBWNlc2Zz0@54.217.35.119:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B19%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6eVJHSmh3a01BaWgzbGM0VXFyUHJFeDV0THg2RkdHSFJYeXZReTNWYytQTT0@108.132.9.181:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B21%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.37.223.148:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B73%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2VMc1pUd1U5ZzNvNU9IWUlubmFqaXJ0dUticjYzWlcwYm1CVnNjSG42Zz0@52.210.202.126:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B25%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6eXpUcFlqc0lWWlpNNVR5Ty9PeFdQd2ZuaVM4SHY5VTBNdVRYL1lSTXZxYz0@52.215.77.90:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B16%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6NjZvR09nZjh6eERLc0FSbHBwYUUwVWtTYW5lMWdaQmRkOENzTEladHpkZz0@3.253.38.129:443#IE%20%F0%9F%87%AE%F0%9F%87%AA%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TC9qZTEyQi9kNHNOVFNSa09hU3pDaS91dkxKbGxOU3J5RUNGSXJMWGVZRT0@3.254.154.85:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B23%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6c2Z3QjBoK2ZGVzJXMjBjbWVWNmRDa0V5cEtOby9YQmhwaHF3MXphejNpST0@54.247.229.151:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B26%5D
-hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.215:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B131%5D
-vless://cb89fb81-3038-407d-b0f1-8ec3840dc489@backend.sakhweb.fyi:443?security=reality&type=raw&fp=firefox&flow=xtls-rprx-vision&sid=7271129440ade8fa&pbk=13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ&sni=backend.sakhweb.fyi#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B200%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6dENtUWJoWUxvVjVXRWxkSjVJSjN1VjZmSGk2bmVieEtPME9VclNiU3FsST0@3.252.124.143:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B15%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6T3gwSGRBcTE5VGZaLzFoUW5jbEZTVGdkaHR4OTZ5bXdlWlJseDA4UHZWRT0@108.129.85.38:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B24%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6eEFCY1FlUkdpMVZCcjR6U053TENjS0lIMTF0NHpVaEZHR1E4K0QwNlk2UT0@108.129.210.130:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B31%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6YWtBNlJaeGFqWFpwL0ZuWTQ3UXFSbFg5ZFFLbGZpWVBxWCtVMW1McjhzVT0@3.250.33.239:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B9%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6am5ZbmdFMWVqMytGd0NybW9aRlFJazczUXJwQnFoTVlnSVpWUU5ESjRUND0@3.254.176.80:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B28%5D
-vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@3443abt.de26.hopnode.icu:443?encryption=none&security=reality&fp=firefox&pbk=0EZuykHgHu0kAuY6Pq7bs7cnPtCpX_b8b0ZbNt2mgEc&sid=9ce112b1a9216337&spx=/&type=tcp&headerType=none&sni=3443abt.de26.hopnode.icu#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B128%5D
+vless://50414e45-4c5f-5a45-5553-548f3d923efa@62.72.166.255:443?security=tls&type=ws&path=/stream/PANEL_ZEUS/548f3d923efa/loc-0&host=j8zyajexutxs.gdzliieyu01s.workers.dev&packetEncoding=xudp&fp=chrome&sni=j8zyajexutxs.gdzliieyu01s.workers.dev#%E7%BA%A6%E6%97%A6_122308003%20%5B1%5D
+vless://14288ba3-e8e7-4287-bd29-992eb1c40958@unpkg.com:443?type=ws&security=tls&fp=chrome&host=ws.holograms.media&path=/ws&sni=ws.holograms.media#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B102%5D
+vless://528dbfe8-d8bc-4fc6-b043-7f8997cffbfe@94.247.142.1:443?security=tls&fp=chrome&type=ws&headerType=none&host=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV&path=/&sni=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2659%5D
+hysteria2://a2b639c82271fec35031bf27096d0680e461a70d986b6cf2b812222f3898e30a@172.232.133.230:31443?obfs=salamander&obfs-password=6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD&sni=api.push.apple.com#%F0%9F%87%B8%F0%9F%87%AA%20%5B1%5D
+hysteria2://d70cb80619188015a82441dcc1d7db6e442172b7c77fa28882be49d5a5dc479c@172.232.136.49:31443?obfs=salamander&obfs-password=6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD&sni=api.push.apple.com#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B256%5D
+hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@187.54.13.69:8443?sni=se02.static-s3.org#%E5%B7%B4%E8%A5%BF_122404177%20%5B1%5D
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY5b3BlbnByb3h5bGlzdC5jb20gdm1lc3MtSVQgWzFdIiwiYWRkIjoiMjAyLjUwLjI1My42OSIsInBvcnQiOjExMzcxLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwiZnAiOiJjaHJvbWUifQ==#%F0%9F%87%AE%F0%9F%87%B9openproxylist.com%20vmess-IT%20%5B1%5D
+hysteria2://f1babc79-ae9d-4771-9b72-6e5787931ba2@46.8.210.117:18241?security=tls&alpn=h3&fp=edge&sni=work.sywl2live.us#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B52%5D
+vmess://eyJ2IjoiMiIsInBzIjoiXHVkODNjXHVkZGViXHVkODNjXHVkZGY3IEZyYW5jZSBbMTMzXSIsImFkZCI6IjE3OC45My45MS4xNyIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlLCJmcCI6ImNocm9tZSJ9#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B133%5D
+vless://ca7ece66-d685-4767-ae82-b930b125dcb8@153.76.190.48:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&pbk=47hpphduzqRFoqZoPU0WBbpuBnIcSxmuiLkpfU9jmTA&sid=7ab6a48d34079ca2&spx=/&sni=wiki.wetkiss.ru#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%5B1%5D
+vless://231feefb-a936-42f1-8d30-1fe424a7fb2c@48.103.126.9:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8&sid=d9b3397494a1eece&sni=wavecove.net#%F0%9F%87%A9%F0%9F%87%AA%20AetrisVPN%20%5B1%5D
+vless://9f55bff9-a22f-47b3-b278-2c1b68491237@e5bbd0t.msk7.quillpoint.pics:443?encryption=none&type=tcp&security=reality&pbk=KSxmhAz4lm6NAJHs8A9RT2Fe2e0jwvwpLkTMPocfwF0&sid=0f82658061a2bf47&fp=firefox&spx=/&sni=e5bbd0t.msk7.quillpoint.pics#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B28%5D
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@172.238.225.129:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20%5B1%5D
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@172.238.232.135:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B132%5D
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@172.238.232.125:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20%5B2%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.37.223.148:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B80%5D
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.78.189:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%C2%B7%20Milan%20%5B1%5D
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@172.232.216.247:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B127%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.170.86.246:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B71%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@13.39.160.142:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B82%5D
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.215:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B130%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.242.241:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B262%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.240.254:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B266%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.240.92:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B265%5D
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.253:52446?insecure=1&obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B129%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B256%5D
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.125:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B131%5D
+hysteria2://28b48446ccb714a831ed40b9dbd845e9@104.105.95.50:52446?obfs=salamander&obfs-password=38db7215428a2328ac66f512b3782c7d&sni=api.push.apple.com#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B128%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.240.93:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B264%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.242.171:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B263%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2VMc1pUd1U5ZzNvNU9IWUlubmFqaXJ0dUticjYzWlcwYm1CVnNjSG42Zz0@52.210.202.126:443#IE%20%F0%9F%87%AE%F0%9F%87%AA%20%5B1%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.240.243:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B267%5D

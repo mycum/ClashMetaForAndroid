@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 24.12.2026 07:03)
+# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 24.12.2026 09:07)
 # 🧭 Happ iOS compatibility ranked: 16
-# 📊 Stats: Вход: 5032 | Пинг: 66 | >=200KB/s: 58 | SB-Old: 32 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
+# 📊 Stats: Вход: 6033 | Пинг: 95 | >=200KB/s: 74 | SB-Old: 32 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
 
-vless://231feefb-a936-42f1-8d30-1fe424a7fb2c@48.103.126.9:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8&sid=d9b3397494a1eece&sni=wavecove.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B10%5D
-vless://cb89fb81-3038-407d-b0f1-8ec3840dc489@backend.sakhweb.fyi:443?security=reality&type=raw&sni=backend.sakhweb.fyi&fp=firefox&flow=xtls-rprx-vision&sid=7271129440ade8fa&pbk=13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B200%5D
-vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@3443abt.de26.hopnode.icu:443?encryption=none&security=reality&sni=3443abt.de26.hopnode.icu&fp=firefox&pbk=0EZuykHgHu0kAuY6Pq7bs7cnPtCpX_b8b0ZbNt2mgEc&sid=9ce112b1a9216337&spx=/&type=tcp&headerType=none#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B128%5D
-vless://db454a20-48b6-4003-8d7a-9990507a23ec@a35dd1t.us14.garnetvale.icu:443?encryption=none&type=tcp&security=reality&sni=a35dd1t.us14.garnetvale.icu&pbk=vGkssYpYMq9-qBr3aHJQZRKz1MSJELZ1lYdOIOQZljY&sid=9e74b2cf5f5b63fd&fp=firefox&spx=/#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg%3AVLESSFORU%20%F0%9F%87%B3%F0%9F%87%B1
-vless://9f55bff9-a22f-47b3-b278-2c1b68491237@e5bbd0t.msk7.quillpoint.pics:443?encryption=none&type=tcp&security=reality&sni=e5bbd0t.msk7.quillpoint.pics&pbk=KSxmhAz4lm6NAJHs8A9RT2Fe2e0jwvwpLkTMPocfwF0&sid=0f82658061a2bf47&fp=firefox&spx=/#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B18%5D
-vless://db454a20-48b6-4003-8d7a-9990507a23ec@22efdct.de38.lindqvist.icu:443?encryption=none&type=tcp&security=reality&sni=22efdct.de38.lindqvist.icu&pbk=xkSpJbQNl-ro1OczCDAqd0EVI0o378Ta8I9EopINCCk&sid=d2f783805ba277fd&fp=firefox&spx=/#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B152%5D
-vless://1b60a0a8-1e24-491e-9445-038a790721af@74ec5bt.fi12.velloran.shop:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=nZ07JArxC2UdP0Ecu_UbTapRIF_ACy_xCs_XdCZyW3w&sid=ac53ca56e7a14902&sni=74ec5bt.fi12.velloran.shop#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B125%5D
-vless://231feefb-a936-42f1-8d30-1fe424a7fb2c@48.103.126.9:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8&sid=d9b3397494a1eece&sni=wavecove.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B9%5D
-vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@12c3cdg.de26.hopnode.icu:443?encryption=none&security=reality&sni=12c3cdg.de26.hopnode.icu&fp=ios&pbk=Xr53O5CHwwRpe9TFYWKgRwfv5Db5bFiS6SBex7Jk6hg&sid=5ad55809b916f7d2&spx=/&type=grpc&mode=gun&authority=&serviceName=446c8bdfd114#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B114%5D
-vless://db454a20-48b6-4003-8d7a-9990507a23ec@b668cag.nl26.kettlemoor.icu:443?encryption=none&type=grpc&security=reality&sni=b668cag.nl26.kettlemoor.icu&pbk=8H28co0SYxzVaS-mCGXF0MsNUWktak0b3LV5E9XsmD8&sid=171b9d812e93e16a&fp=firefox&spx=/&serviceName=9b0e0f920da9#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%5B3%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.207:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1908%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B861%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.180:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B941%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.122.186.63:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1905%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B877%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.54:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1494%5D
+vless://50414e45-4c5f-5a45-5553-548f3d923efa@62.72.166.255:443?security=tls&type=ws&path=/stream/PANEL_ZEUS/548f3d923efa/loc-0&host=j8zyajexutxs.gdzliieyu01s.workers.dev&packetEncoding=xudp&sni=j8zyajexutxs.gdzliieyu01s.workers.dev&fp=chrome#%E7%BA%A6%E6%97%A6_122308003%20%5B1%5D
+vless://528dbfe8-d8bc-4fc6-b043-7f8997cffbfe@94.247.142.1:443?security=tls&fp=chrome&sni=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV&type=ws&headerType=none&host=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2659%5D
+vless://ca7ece66-d685-4767-ae82-b930b125dcb8@153.76.190.48:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=wiki.wetkiss.ru&fp=firefox&pbk=47hpphduzqRFoqZoPU0WBbpuBnIcSxmuiLkpfU9jmTA&sid=7ab6a48d34079ca2&spx=/#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%20%5B1%5D
+vless://231feefb-a936-42f1-8d30-1fe424a7fb2c@48.103.126.9:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8&sid=d9b3397494a1eece&sni=wavecove.net#%F0%9F%87%A9%F0%9F%87%AA%20AetrisVPN%20%5B1%5D
+vless://9f55bff9-a22f-47b3-b278-2c1b68491237@e5bbd0t.msk7.quillpoint.pics:443?encryption=none&type=tcp&security=reality&sni=e5bbd0t.msk7.quillpoint.pics&pbk=KSxmhAz4lm6NAJHs8A9RT2Fe2e0jwvwpLkTMPocfwF0&sid=0f82658061a2bf47&fp=firefox&spx=/#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B28%5D
+vless://50414e45-4c5f-5a45-5553-548f3d923efa@92.53.189.245:443?security=tls&fp=chrome&sni=j8zyajexutxs.gdzliieyu01s.workers.dev&type=ws&headerType=none&host=j8zyajexutxs.gdzliieyu01s.workers.dev&path=/stream/PANEL_ZEUS/548f3d923efa/loc-1#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B449%5D
+vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@3443abt.de26.hopnode.icu:443?encryption=none&security=reality&sni=3443abt.de26.hopnode.icu&fp=firefox&pbk=0EZuykHgHu0kAuY6Pq7bs7cnPtCpX_b8b0ZbNt2mgEc&sid=9ce112b1a9216337&spx=/&type=tcp&headerType=none#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%5B142%5D
+vless://4859c235-2530-4062-9a0b-ea859cbbf861@129.159.84.71:443?encryption=none&security=tls&sni=1.proxy2.us.ci&fp=ios&alpn=h3%2Ch2%2Chttp/1.1&type=ws&host=1.proxy2.us.ci.&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2720%5D
+vless://231feefb-a936-42f1-8d30-1fe424a7fb2c@48.103.126.9:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-mWKv2PBJJo4L-QD9QSykM1go12m1sUInqsQn1TARB8&sid=d9b3397494a1eece&sni=wavecove.net#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B23%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.153:19999#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B279%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.122.186.63:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1051%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.180:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1012%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.207:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1934%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.18:19999#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B68%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1042%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.54:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1513%5D
