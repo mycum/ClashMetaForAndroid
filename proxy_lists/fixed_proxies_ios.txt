@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 25.12.2026 13:01)
+# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 25.12.2026 15:01)
 # 🧭 Happ iOS compatibility ranked: 16
-# 📊 Stats: Вход: 5619 | Пинг: 127 | >=200KB/s: 98 | SB-Old: 32 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
+# 📊 Stats: Вход: 5279 | Пинг: 106 | >=200KB/s: 91 | SB-Old: 32 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
 
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@212.46.33.89:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=z37XIezsPyfMgmdXyFd9qT4C4maDAs1OcRt-wfyrXVo&sid=9c2378562188c3cb&sni=slowkd.sadiepinki.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B55%5D
-vless://fd8ddfc9-1106-4642-9b57-39cc0e0a0f64@node-nl.avara.fit:443?security=reality&flow=xtls-rprx-vision&sni=node-nl.avara.fit&fp=firefox&pbk=jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B87%5D
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@news.zoom.us:2096?security=tls&type=ws&path=/&host=specialforces.asia&alpn=h2&sni=specialforces.asia&fp=chrome&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2101%5D
-vless://4859c235-2530-4062-9a0b-ea859cbbf861@129.159.84.71:443?encryption=none&security=tls&sni=1.proxy2.us.ci&fp=ios&alpn=h3%2Ch2%2Chttp/1.1&type=ws&host=1.proxy2.us.ci.&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1753%5D
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@news.zoom.us:2096?type=ws&security=tls&fp=chrome&sni=specialforces.asia&host=specialforces.asia&vcn=specialforces.asia&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2100%5D
-vless://fd8ddfc9-1106-4642-9b57-39cc0e0a0f64@62.83.164.178:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=jtwwnj2p4FdgQmUliAwTBwG-4RMKTte75LSuVPVkxXQ&sni=node-nl.avara.fit#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B84%5D
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.20:2096?encryption=none&security=tls&sni=specialforces.asia&fp=chrome&alpn=h2&vcn=specialforces.asia&type=ws&host=specialforces.asia&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B4198%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.180:19999#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B19%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.153:19999#CA%20%F0%9F%87%A8%F0%9F%87%A6%20%5B3%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.122.186.63:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2737%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.99:19999#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B16%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2911%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B3881%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.207:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B3865%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.198:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2871%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.252.128.18:19999#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B70%5D
+vless://ca3dc010-2348-eac4-9dae-98fec02c6e46@bla-bla-bl.anti-zapret.com:8443?security=reality&encryption=none&sni=bla-bla-bl.anti-zapret.com&fp=firefox&pbk=0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY&sid=cbb0a5c1dc905505#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B387%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.124.168.16:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B128%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.231.16:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%B2%F0%9F%87%BD%20Mexico%20%5B19%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.20.16:52014?type=raw&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B2%F0%9F%87%BD%20Mexico%20%5B1%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.49.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1125%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.49.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2647%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%20%5B22%5D
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@188.208.49.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1126%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.153:19999#%F0%9F%87%A8%F0%9F%87%A6%20Canada%20%5B444%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1999%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.18:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2811%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.180:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1552%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.198:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1998%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.207:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B2870%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.122.186.63:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1996%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.45:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1247%5D
