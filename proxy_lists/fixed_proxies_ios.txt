@@ -1,20 +1,20 @@
-# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 28.12.2026 02:30)
+# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 28.12.2026 04:27)
 # 🧭 Happ iOS compatibility ranked: 16
-# 📊 Stats: Вход: 4845 | Пинг: 51 | >=200KB/s: 38 | SB-Old: 25 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
+# 📊 Stats: Вход: 4702 | Пинг: 81 | >=200KB/s: 50 | SB-Old: 32 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16
 
-vless://62042f4d-edda-48f7-9988-6e4e99c2ee2b@78.17.25.91:2443?security=reality&type=tcp&flow=xtls-rprx-vision&sni=igra.njservice.ru&fp=safari&pbk=rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs&sid=4cc13b9ea2272f0e#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B12%5D
-vless://0381455c-bfd2-44f0-8537-127e168a04a1@82.24.154.22:443?security=reality&fp=firefox&pbk=lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU&sid=08485ad122fafbd5&sni=f3b21at.de23.hopnode.icu#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B18%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B53%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.216:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B127%5D
+vless://da2eb7cb-3d82-597a-80de-ddde254f8b0e@144.31.34.176:443?flow=xtls-rprx-vision&security=reality&sni=e6.cookiesvpn.top&fp=firefox&pbk=aOSsn0B4042rLVuAjStrz6tpQDVwqtQ619j9FO7t120&sid=8f014b41474a5b8f&encryption=none&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B76%5D
+vless://62042f4d-edda-48f7-9988-6e4e99c2ee2b@91.108.249.147:8080?security=reality&type=tcp&flow=xtls-rprx-vision&encryption=none&sni=igra.njservice.ru&pbk=rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs&sid=4cc13b9ea2272f0e&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B24%5D
+vless://7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa@de2.lalibobi.online:443?security=reality&pbk=TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE&sid=569eb4ca6edbd45f&fp=firefox&sni=rheinmode.rtxownerez.com&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B67%5D
+vless://62042f4d-edda-48f7-9988-6e4e99c2ee2b@78.17.25.91:2443?security=reality&type=tcp&flow=xtls-rprx-vision&sni=igra.njservice.ru&fp=safari&pbk=rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs&sid=4cc13b9ea2272f0e#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B14%5D
+vless://54a84681-99f5-4cff-b42a-832746b0877d@x.jimobenpao.com:443?type=ws&security=tls&fp=chrome&sni=x.jimobenpao.com&path=/#MN%20%F0%9F%87%B2%F0%9F%87%B3%20%5B1%5D
+vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@88.218.44.9:8443?security=reality&sni=www.epson.com&fp=firefox&pbk=Rt2wltCWOxIroFggNWMudZDBJXls8DsF4icaWqxKDk8&type=grpc&serviceName=TunService&mode=gun&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1755%5D
+vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@140.235.169.9:8443?encryption=none&type=grpc&security=reality&sni=www.lenovo.com&pbk=tICt4RT_Rw9KAU8hIf05_fzAMZnfUUyMfE-Ept6zcBY&fp=firefox&serviceName=TunService#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1091%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.125.9:19999#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%5B6%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.216:19999#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B124%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.92:19999#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B42%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.125.9:19999#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20%5B4%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.27:19999#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%5B68%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.81:19999#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%5B9%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.124.9:19999#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B39%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.81:19999#%F0%9F%87%A8%F0%9F%87%AD%20AetrisVPN%20%5B2%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.27:19999#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%5B69%5D
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.110:19999#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B41%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1007%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1939%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.198:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1468%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.99:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1032%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.180:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1041%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.117:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1210%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B114%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B903%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.180:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B938%5D
