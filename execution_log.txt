@@ -3795,3 +3795,4 @@
 2026-12-31 13:32:22 | Вход: 5800 | Пинг: 77 | >=200KB/s: 51 | SB-Old: 26 | SB-HY: 32 | v2rayN/Happ: 32 | Happ-iOS: 16 | ✅ SB/общий список обновлён | clash обновлён | ios обновлён | HappLists: clash=32, ios=16
 2026-12-31 15:33:22 | Вход: 5646 | Пинг: 51 | >=200KB/s: 28 | SB-Old: 20 | SB-HY: 25 | v2rayN/Happ: 27 | Happ-iOS: 16 | ✅ SB/общий список обновлён | clash обновлён | ios обновлён | HappLists: clash=27, ios=16
 2026-12-31 21:20:02 | Вход: 5377 | Пинг: 24 | >=200KB/s: 17 | SB-Old: 13 | SB-HY: 17 | v2rayN/Happ: 17 | Happ-iOS: 14 | ✅ SB/общий список обновлён | clash обновлён | ios обновлён | HappLists: clash=17, ios=14
+2026-12-31 23:21:23 | Вход: 5519 | Пинг: 63 | >=200KB/s: 23 | SB-Old: 10 | SB-HY: 12 | v2rayN/Happ: 23 | Happ-iOS: 16 | ✅ SB/общий список обновлён | clash обновлён | ios обновлён | HappLists: clash=23, ios=16
