@@ -1,28 +1,26 @@
-# profile-title: 🚀 Telegood v2rayN / Happ Android (ТОП-32 от 01.01.2027 17:43)
-# 🧭 Xray compatibility ranked: 24
-# 📊 Stats: Вход: 5987 | Пинг: 41 | >=200KB/s: 24 | SB-Old: 17 | SB-HY: 24 | v2rayN/Happ: 24 | Happ-iOS: 16
+# profile-title: 🚀 Telegood v2rayN / Happ Android (ТОП-32 от 01.01.2027 19:47)
+# 🧭 Xray compatibility ranked: 22
+# 📊 Stats: Вход: 5866 | Пинг: 83 | >=200KB/s: 23 | SB-Old: 17 | SB-HY: 22 | v2rayN/Happ: 22 | Happ-iOS: 16
 
-vless://b9e454d9-5c87-4e34-a011-fb8340151548@144.31.179.103:443?flow=xtls-rprx-vision&security=reality&sni=api.orechkin.store&fp=firefox&pbk=Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk&sid=a010989006a71b7d#SE%20%F0%9F%87%B8%F0%9F%87%AA%20%5B18%5D
-vless://09c7dca9-db0c-47ab-b653-f7aae52ec890@43.202.192.75:443?type=tcp&security=reality&path=/&sni=www.microsoft.com&fp=chrome&flow=xtls-rprx-vision&pbk=DH0JIcyiDRUdWmVSNrfVPUJSdvXvi7vFWjDSW6SYSCQ&sid=5de9fa4747c27016#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%20%5B1%5D
-vless://99c20047-7bd2-46ad-9fc3-d357a88372ab@usamoqtaim.gufu.ir:2087?encryption=none&fp=chrome&headerType=none&security=tls&sni=panelpasar.fxfast.site&type=tcp#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B1492%5D
-vless://cea361e9-904d-43e7-ab15-ee7ff34aa8af@abood2.tg-ahmed2003xxx.site:443?alpn=h2%2Chttp/1.1&authority=&encryption=none&fp=chrome&security=tls&serviceName=ahmad3214&sni=abood2.tg-ahmed2003xxx.site&type=grpc#FR%20%F0%9F%87%AB%F0%9F%87%B7%20%5B225%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphNV91cGxVQjhkTGplOXlWQXRidnVwRXl3SmFwTF9uSg@main.sorixety.zqpm.ir:30399#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%5B20%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.221.79.63:19999#%F0%9F%87%AC%F0%9F%87%A7%20AetrisVPN%20%5B7%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%5B9%5D
-ss://YWVzLTI1Ni1nY206NWFVemh3OGZHVjh4UnZWeg@172.96.194.51:18760#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B239%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20AetrisVPN%20%5B96%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20AetrisVPN%20%5B62%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.99:19999#%F0%9F%87%AA%F0%9F%87%BA%20AetrisVPN%20%5B55%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJYXItOVBjSU8tU0ZKNFltbVoxcWFB@sg.sth-outline.giize.com:1081#SG%20%F0%9F%87%B8%F0%9F%87%AC%20%5B6%5D
-ss://YWVzLTI1Ni1nY206MGFiOWY0NjEzZjc1MzBlZmQwNDMwZWFmMTAyOTlmNTY@154.9.252.21:32513#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B59%5D
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphNV91cGxVQjhkTGplOXlWQXRidnVwRXl3SmFwTF9uSg@main.sorixety.zqpm.ir:57719#%F0%9F%8C%90%20Anycast-IP%20%5B468%5D
-ss://YWVzLTI1Ni1nY206NWFVemh3OGZHVjh4UnZWeg@c33s1.portablesubmarines.com:18760#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B238%5D
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MlBxMjJ4NGtDd01xVURkWXR0cnUyR0YyZkFPNFJxNkJRWmNGVGw0RmErND0@dc.goharirad.sbs:55315#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%5B18%5D
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206T0kyQ2RCR0JLem1EK0FCOGh2aE9CUT09@14.1.99.77:12347#%F0%9F%87%A8%F0%9F%87%B3%20China%20%5B3%5D
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206UzJYQk9YK3k5dTRtcHBKcDVDSEdrdz09@216.167.19.72:2053#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%5B19%5D
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206R3pEcTJSaFBybUhaWmZLWFlYbnR6dz09@38.150.35.70:8444#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B237%5D
-vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@g-input-1.kryvento.ir:443?sni=g-output-1.kryvento.ir&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#%F0%9F%87%A9%F0%9F%87%AAopenproxylist.com%20vless-DE%20%5B1%5D
-hy2://582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe@172.104.203.43:31443?insecure=1&obfs=salamander&obfs-password=DuyU1j1JaA426Xyo3yowNl1BWmghYQC2&sni=api.push.apple.com#4Sarina-88d56562b5%20%5B1%5D
-hy2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.237.120:47751?sni=api.push.apple.com&path=/&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&allow_insecure=1#%F0%9F%87%B3%F0%9F%87%B1%20NL%202%20%5B1%5D
-hy2://Gp_3f5799b6cc30da706bc4d9e4@80.47.65.180:8444?sni=www.bing.com&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B40%5D
-hy2://cba11bd8-5b5f-436b-a006-3df053b31a83@109.107.189.78:443?sni=arena-pl.lalibobi.online#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%2ACIDR%20%5B1%5D
+vless://3afeca27-8f56-4573-aa5d-1b6739586e54@star0.kharabetam.de:2053?alpn=h3%2Ch2%2Chttp/1.1&encryption=none&fp=chrome&host=cld.kharabetam.de&path=/NoBodyKnowS&security=tls&sni=cld.kharabetam.de&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1143%5D
+vless://6ca382d7-4d2d-4982-8d1b-4152e5858761@49.13.48.97:6655?security=reality&pbk=Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE&sid=6ab3373ea7da156f&fp=edge&sni=tgju.org&type=tcp&headerType=none&host=tgju.org&path=/#%F0%9F%87%A9%F0%9F%87%AA%20103868%20%5B1%5D
+vless://627d2f8b-732f-4089-9288-9eb48b9d3a39@18.136.202.250:443?security=reality&flow=xtls-rprx-vision&pbk=jWtytRxB31Gi9JFRAOqEfspHv-wcVnDRWQzbAViSi2c&sid=183dc5f4be0abfb8&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=/#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B1%5D
+vless://cea361e9-904d-43e7-ab15-ee7ff34aa8af@abood2.tg-ahmed2003xxx.site:443?alpn=h2%2Chttp/1.1&authority=&encryption=none&fp=chrome&security=tls&serviceName=ahmad3214&sni=abood2.tg-ahmed2003xxx.site&type=grpc#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B333%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.221.79.63:19999#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B20%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJYXItOVBjSU8tU0ZKNFltbVoxcWFB@sg.sth-outline.giize.com:1081#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B20%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B25%5D
+ss://YWVzLTI1Ni1nY206NWFVemh3OGZHVjh4UnZWeg@c33s1.portablesubmarines.com:18760#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B3147%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1082%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.99:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1052%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B933%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGWmg1aWNTekI1SmJ1ZXNOY2NwQlA3TEw@45.153.129.65:8388#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B142%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGREh5Y09HNEVEd3p6RzJ4@216.36.88.142:8388#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B3145%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0UUdBNVJ3SlUzcGMyV0sz@216.36.111.121:8388#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B3141%5D
+ss://YWVzLTI1Ni1nY206NWFVemh3OGZHVjh4UnZWeg@172.96.194.51:18760#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B3148%5D
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206clE2dXJzaUpZQksyNGRLcnhmRElSNmZrcjJ3Y3l0a0lVdkpWSldpU3Brdz0@216.167.25.48:2096#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B3140%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Lzh1S1gwSWpYd1B4NU8yd1k3bm9UK0pCakxERkl2Tk9TUFFKVmpaSkpHTT0@52.209.66.43:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B15%5D
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0@fi-hs-006.superfast-vpn.com:35264#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B24%5D
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform103.golnamakcert.top:80?path=/platform103&security=none&type=ws#%F0%9F%87%B2%F0%9F%87%BD%20Mexico%20%5B6%5D
+hy2://582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe@172.104.203.43:31443?insecure=1&obfs=salamander&obfs-password=DuyU1j1JaA426Xyo3yowNl1BWmghYQC2&sni=api.push.apple.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B558%5D
+hy2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.237.120:47751?sni=api.push.apple.com&path=/&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&allow_insecure=1#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B561%5D
+hy2://7oPAkMUIMtJSVD4QSGzLc4yK@23.94.208.69:443?sni=hy2.mm22.top#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1036%5D
