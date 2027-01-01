@@ -1,8 +1,17 @@
-# profile-title: ⚡ Telegood Sing-box HY2 (ТОП-32 от 01.01.2027 21:48)
-# 🛡️ Verified Elite: 4
-# 📊 Stats: Вход: 5546 | Пинг: 38 | >=200KB/s: 4 | SB-Old: 3 | SB-HY: 4 | v2rayN/Happ: 4 | Happ-iOS: 3
+# profile-title: ⚡ Telegood Sing-box HY2 (ТОП-32 от 01.01.2027 23:48)
+# 🛡️ Verified Elite: 13
+# 📊 Stats: Вход: 5550 | Пинг: 24 | >=200KB/s: 13 | SB-Old: 9 | SB-HY: 13 | v2rayN/Happ: 13 | Happ-iOS: 9
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%5B2%5D
-hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@d83f22ac-tmm5c0-u10a65-1os43.nw4.hyhuawei.com:443?sni=d83f22ac-tmm5c0-u10a65-1os43.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B156%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.221.79.63:19999#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B16%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B814%5D
+hysteria2://582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe@172.104.203.43:31443?insecure=1&obfs=salamander&obfs-password=DuyU1j1JaA426Xyo3yowNl1BWmghYQC2&sni=api.push.apple.com#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B266%5D
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.237.120:47751?path=%2f&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&allow_insecure=1&sni=api.push.apple.com#%F0%9F%87%B3%F0%9F%87%B1%20NL%202%20%5B1%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.221.79.63:19999#%F0%9F%87%AC%F0%9F%87%A7%20AetrisVPN%20%5B6%5D
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform103.golnamakcert.top:80?path=/platform103&security=none&type=ws#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%5B1%5D
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0@fi-hs-006.superfast-vpn.com:35264#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B7%5D
+vless://6ca382d7-4d2d-4982-8d1b-4152e5858761@49.13.48.97:6655?security=reality&pbk=Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE&sid=6ab3373ea7da156f&fp=edge&type=tcp&headerType=none&host=tgju.org&path=/&sni=tgju.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B341%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%5B3%5D
+hysteria2://7oPAkMUIMtJSVD4QSGzLc4yK@23.94.208.69:443?sni=hy2.mm22.top#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B612%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20AetrisVPN%20%5B54%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bE5JcHJaN2R3L3NGQ3lyNWJLY1lxcHg4eDNSN1VpdU5hTDNnY1dTZHZGaz0@52.18.192.112:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B14%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.176.135:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B217%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGREh5Y09HNEVEd3p6RzJ4@216.36.88.142:8388#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1690%5D
+hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@arena-pl.lalibobi.online:443?sni=arena-pl.lalibobi.online#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B19%5D

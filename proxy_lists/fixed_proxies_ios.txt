@@ -1,7 +1,13 @@
-# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 01.01.2027 21:48)
-# 🧭 Happ iOS compatibility ranked: 3
-# 📊 Stats: Вход: 5546 | Пинг: 38 | >=200KB/s: 4 | SB-Old: 3 | SB-HY: 4 | v2rayN/Happ: 4 | Happ-iOS: 3
+# profile-title: 🍎 Telegood Happ iOS (ТОП-16 от 01.01.2027 23:48)
+# 🧭 Happ iOS compatibility ranked: 9
+# 📊 Stats: Вход: 5550 | Пинг: 24 | >=200KB/s: 13 | SB-Old: 9 | SB-HY: 13 | v2rayN/Happ: 13 | Happ-iOS: 9
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%5B2%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.221.79.63:19999#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B16%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B814%5D
+vless://6ca382d7-4d2d-4982-8d1b-4152e5858761@49.13.48.97:6655?security=reality&pbk=Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE&sid=6ab3373ea7da156f&fp=edge&sni=tgju.org&type=tcp&headerType=none&host=tgju.org&path=/#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B341%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.221.79.63:19999#%F0%9F%87%AC%F0%9F%87%A7%20AetrisVPN%20%5B6%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6Zkl6WjhyYTJxRFhHdTlMdGhSMXVB@jp.sth-outline.giize.com:1081#JP%20%F0%9F%87%AF%F0%9F%87%B5%20%5B3%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20AetrisVPN%20%5B54%5D
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGREh5Y09HNEVEd3p6RzJ4@216.36.88.142:8388#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1690%5D
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206R3N4Vzg1Ly8wNDdUYk5yZEFFa2lONHBxZVUvdlFCVEZNLzdhek9IbGR4ST0@fi-hs-006.superfast-vpn.com:35264#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B7%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bE5JcHJaN2R3L3NGQ3lyNWJLY1lxcHg4eDNSN1VpdU5hTDNnY1dTZHZGaz0@52.18.192.112:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B14%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.176.135:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B217%5D
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform103.golnamakcert.top:80?path=/platform103&security=none&type=ws#%F0%9F%87%AE%F0%9F%87%B1%20Israel%20%5B1%5D
