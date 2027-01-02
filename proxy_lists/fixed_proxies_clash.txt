@@ -1,20 +1,29 @@
-# profile-title: 🚀 Telegood v2rayN / Happ Android (ТОП-32 от 02.01.2027 16:51)
-# 🧭 Xray compatibility ranked: 16
-# 📊 Stats: Вход: 5780 | Пинг: 27 | >=200KB/s: 16 | SB-Old: 13 | SB-HY: 16 | v2rayN/Happ: 16 | Happ-iOS: 16
+# profile-title: 🚀 Telegood v2rayN / Happ Android (ТОП-32 от 02.01.2027 18:52)
+# 🧭 Xray compatibility ranked: 25
+# 📊 Stats: Вход: 5846 | Пинг: 44 | >=200KB/s: 25 | SB-Old: 11 | SB-HY: 25 | v2rayN/Happ: 25 | Happ-iOS: 12
 
-vless://b219ab9a-60c9-4a9f-8797-d062f4a5ef45@37.49.229.54:443?flow=xtls-rprx-vision&security=reality&sni=media.rustle.vip&fp=firefox&pbk=oVHeon8tSGGG8ToktcgwBrAa0uTEaannTR9yZKShtiQ&sid=8bee1ab3244896b4#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B95%5D
-vless://55952c88-c044-4775-a20b-b50ef86b13f2@sos.v4.rnpteam.com:443?pcs=59c3c35d69db8cdd8291eb7dde63401e35342409fefe934761345d087a56aeba&path=/&security=tls&encryption=none&host=force2-xn.lorqina.ir&type=ws&fp=chrome&alpn=http/1.1&sni=force2-xn.lorqina.ir#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%20%5B5%5D
-vless://fad7aba5-f332-4562-b78e-aa94ccc3c0cf@104.25.156.54:8443?type=ws&path=/lsewcx&host=cdn.lsewcx.dpdns.org&security=tls&sni=cdn.lsewcx.dpdns.org&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B1185%5D
-vless://90f65f51-2291-467e-a65d-d053ad85419e@31.76.39.13:443?flow=xtls-rprx-vision&security=reality&sni=uk.newvolna.net&fp=firefox&pbk=w1NY3-QD0NLXpzPzkuohjQMbvCSB1C9le_L8oZhOKhE&sid=b6ce545791b8b4e9#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B325%5D
-vless://ca71450e-52a9-456c-8d94-235626c34ca7@34.143.198.16:443?encryption=none&pbk=U7KeMsL4TR8AgllcH1Y21f0zIdOtiE6tk3nca9KEs1Y&sid=6ba85179e30d4fc2&security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B93%5D
-vless://98582180-51b5-4d51-88c7-a6b56ad9217c@31.177.111.173:443?alpn=http/1.1&encryption=none&fp=chrome&host=sigmacaspi.com&path=/2deee175bc8715b3ws&security=tls&type=ws&sni=sigmacaspi.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%E2%80%94%20%2314%20%5B1%5D
-vless://21e9774c-bb55-452a-9f4a-3fb9488aa998@8.211.131.8:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=-6EQEub8IzQx3KBatHnmbSOs2cmlOM9oLXLZFAwZnRw&sid=ffa37767#%F0%9F%87%AF%F0%9F%87%B5%20Japan%20%5B18%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.221.79.63:19999#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B32%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B923%5D
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.153:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B3004%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.179.188:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B345%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.177.156:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B80%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.177.213.30:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B55%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bE5JcHJaN2R3L3NGQ3lyNWJLY1lxcHg4eDNSN1VpdU5hTDNnY1dTZHZGaz0@52.18.192.112:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B18%5D
+vless://fad7aba5-f332-4562-b78e-aa94ccc3c0cf@104.25.156.54:8443?type=ws&path=/lsewcx&host=cdn.lsewcx.dpdns.org&security=tls&sni=cdn.lsewcx.dpdns.org&fp=chrome#US%20%F0%9F%87%BA%F0%9F%87%B8%20%5B28%5D
+vless://ca71450e-52a9-456c-8d94-235626c34ca7@34.143.198.16:443?encryption=none&pbk=U7KeMsL4TR8AgllcH1Y21f0zIdOtiE6tk3nca9KEs1Y&sid=6ba85179e30d4fc2&security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%5B73%5D
+vless://90f65f51-2291-467e-a65d-d053ad85419e@31.76.39.13:443?flow=xtls-rprx-vision&security=reality&sni=uk.newvolna.net&fp=firefox&pbk=w1NY3-QD0NLXpzPzkuohjQMbvCSB1C9le_L8oZhOKhE&sid=b6ce545791b8b4e9#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B336%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@188.221.79.63:19999#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B34%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#%F0%9F%87%BA%F0%9F%87%B8%20AetrisVPN%20%5B5%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.153:19999#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B3034%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.65.34:443#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B366%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.177.156:443#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B102%5D
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Uk1UZkQ5ei80RHBoT2xFUi9wL3ZadlQ5NGdtc3liUHAzRzhQQVh5NlVORT0@54.77.116.251:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B1%5D
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Lzh1S1gwSWpYd1B4NU8yd1k3bm9UK0pCakxERkl2Tk9TUFFKVmpaSkpHTT0@52.209.66.43:443#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%5B61%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Lzh1S1gwSWpYd1B4NU8yd1k3bm9UK0pCakxERkl2Tk9TUFFKVmpaSkpHTT0@52.209.66.43:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B14%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6bE5JcHJaN2R3L3NGQ3lyNWJLY1lxcHg4eDNSN1VpdU5hTDNnY1dTZHZGaz0@52.18.192.112:443#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%20%5B13%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.177.213.30:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B60%5D
+hy2://d6e1207c-f41a-11ef-9495-f23c91cfbbc9@8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com:443?sni=8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B160%5D
+hy2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com:443?sni=10839548-tmm5c0-ttyyk7-1h0r9.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B157%5D
+hy2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com:443?sni=fc0786a4-tmm5c0-tw2fdz-1s824.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B82%5D
+hy2://40e084d6-0316-11f0-90e2-f23c913c8d2b@ddfd0b64-tmm5c0-u0aht1-1rz5s.nw4.hyhuawei.com:443?sni=ddfd0b64-tmm5c0-u0aht1-1rz5s.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B85%5D
+hy2://a2313fba-74a6-11ed-a8bf-f23c91cfbbc9@b3dfb3ed-tmm5c0-trg4wh-z65w.nw4.hyhuawei.com:443?insecure=1&sni=b3dfb3ed-tmm5c0-trg4wh-z65w.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B92%5D
+hy2://8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9@38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com:443?sni=38861941-tmm5c0-tvb36r-1qwom.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B154%5D
+hy2://367e233c-2f54-11ee-9ae1-f23c9164ca5d@3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com:443?sni=3226c07a-tmm5c0-u093mf-1mina.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B150%5D
+hy2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@9a07c316-tmkao0-u1vxv2-v3c2.nw4.hyhuawei.com:443?sni=9a07c316-tmkao0-u1vxv2-v3c2.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B124%5D
+hy2://c1785de0-212f-11ef-92aa-f23c9164ca5d@71db9f3f-tmm5c0-tyn7s3-1q3dm.nw4.hyhuawei.com:443?sni=71db9f3f-tmm5c0-tyn7s3-1q3dm.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B159%5D
+hy2://40639730-e027-11ea-87ad-f23c913c8d2b@baf80640-tmm5c0-to0mym-z93q.nw4.hyhuawei.com:443?sni=baf80640-tmm5c0-to0mym-z93q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B152%5D
+hy2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@d83f22ac-tmm5c0-u10a65-1os43.nw4.hyhuawei.com:443?sni=d83f22ac-tmm5c0-u10a65-1os43.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B156%5D
+hy2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com:443?sni=88f7008b-tmm5c0-tonrqx-1khwf.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B121%5D
+hy2://3437f34e-1b77-11eb-8684-f23c913c8d2b@3fd578bb-tpneo0-unh4sc-xm0q.nw4.hyhuawei.com:443?sni=3fd578bb-tpneo0-unh4sc-xm0q.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B126%5D
